@@ -1,6 +1,6 @@
 # Smart Checkout Widgets
 
-> Smart Checkout Widgets is a Shopify checkout customizer for every plan: payment and shipping method rules (hide, rename, reorder, including hiding Cash on Delivery) and Thank You and Order Status page widgets on every Shopify plan except Shopify's Starter plan, plus automatic gifts, customer-choice rewards, upsells and custom fields in checkout on Shopify Plus. It works with Shopify Sidekick, which can read its rules, gifts, widgets, results and survey answers.
+> Smart Checkout Widgets is a Shopify checkout customizer for every plan: payment and shipping method rules (hide, rename, reorder, including hiding Cash on Delivery) and Thank You and Order Status page widgets on every Shopify plan except Shopify's Starter plan, automatic free gifts added in the cart on every Shopify plan (through the Smart Gifts theme app embed), plus gift codes, customer-choice rewards, upsells and custom fields in checkout on Shopify Plus. It works with Shopify Sidekick, which can read its rules, gifts, widgets, results and survey answers.
 
 Payment and shipping rules and Thank You and Order Status widgets work on Basic, Shopify, Advanced and Plus. Widgets on the checkout page itself need Shopify Plus, because Shopify only allows checkout-page customization on Plus. Eight one-click templates cover the most common payment and shipping rules.
 
@@ -20,11 +20,11 @@ Last reviewed: 2026-11-25.
 
 ## Core capabilities
 
-- Automatic free gifts triggered by checkout thresholds.
-- Customer-choice gift selection at checkout.
+- Automatic free gifts added to the cart when it reaches a spend or item minimum, on every Shopify plan: switch on the Smart Gifts in the cart theme app embed. Taken out again if the cart drops below the minimum. Tiers that share a gift give it once.
+- Customer-choice gift selection and gifts unlocked by a discount code, in checkout on Shopify Plus.
 - Checkout upsells and BOGO or automatic discount campaigns.
 - Rule-based checkout upsells (cart has X, offer Y) with per-offer discounts and CSV import.
-- Free gift codes on the cart page through an app proxy, for theme developers.
+- For theme developers: cart-page gift lookups through the app proxy, for gift codes (GET /apps/scw/gift?code=) and for automatic gifts (POST /apps/scw/gift with the cart).
 - A private connector URL for AI assistants, with view-only and view-and-edit access.
 - Trust badges, banners, accordions, custom fields, and payment icons.
 - Payment method rules (hide, rename, reorder) with cart, customer, product, address and date conditions, on every Shopify plan.

@@ -80,7 +80,7 @@
       "name": "Does this require Shopify Plus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Shipping and payment rules, gift discounts and Results work on every Shopify plan. The Thank you and Order status page widgets and order editing work on every plan except Shopify's Starter plan. Plus is needed for widgets on the checkout page itself, for adding gifts to the cart at checkout, and for checkout branding, because Shopify only allows those on Plus."
+        "text": "No. Shipping and payment rules, gift discounts and Results work on every Shopify plan. The Thank you and Order status page widgets and order editing work on every plan except Shopify's Starter plan. Automatic gifts are added in the cart on every plan with the Smart Gifts theme embed. Plus is needed for widgets on the checkout page itself (including gift codes and letting the customer choose a gift) and for checkout branding, because Shopify only allows those on Plus."
       }
     },
     {
@@ -416,7 +416,7 @@
           <thead><tr><th>Section</th><th>What it does</th><th>Where it works</th></tr></thead>
           <tbody>
             <tr><td>Widgets</td><td>Blocks you place in checkout or on the Thank you and Order status pages.</td><td>Every Shopify plan on Thank you and Order status; the checkout page needs Plus</td></tr>
-            <tr><td>Checkout Gifts</td><td>Free products given by an automatic discount or a discount code.</td><td>Every Shopify plan; adding the gift to the cart for the shopper needs Plus</td></tr>
+            <tr><td>Checkout Gifts</td><td>Free products given by an automatic discount or a discount code.</td><td>Every Shopify plan: automatic gifts are added in the cart with the theme embed. Gift codes, customer choice and Buy it now need Plus</td></tr>
             <tr><td>Payment Customizations</td><td>Hide, rename or reorder payment methods.</td><td>Every Shopify plan</td></tr>
             <tr><td>Shipping Customizations</td><td>Hide, rename or reorder delivery options.</td><td>Every Shopify plan</td></tr>
             <tr><td>Delivery Dates</td><td>Lets shoppers choose a delivery or pickup date before they check out. Paid plans.</td><td>Every Shopify plan</td></tr>
@@ -598,13 +598,43 @@
 
       <h2 id="gifts">Checkout gifts</h2>
       <p>
-        Gifts are Shopify discounts that make a product free. Create them under
-        <strong>Checkout Gifts</strong>, then add the <strong>Smart Gifts</strong> app block to
-        the <strong>Order summary</strong> section of the checkout page in Shopify's checkout
-        editor. On Shopify Plus the block adds and removes the gift for the shopper. On other
-        plans there is no checkout block, but the discount still makes the gift free when the
-        shopper adds the gift product to the cart themselves.
+        Gifts are Shopify discounts that make a product free. Automatic gifts are added to the
+        cart and taken out again for the shopper on every Shopify plan; Shopify Plus adds gifts
+        in checkout too.
       </p>
+
+      <h3 id="gift-setup">Set up gifts</h3>
+      <p><strong>Every Shopify plan</strong> (Basic, Shopify, Advanced and Plus):</p>
+      <ol>
+        <li>Create the gift under <strong>Checkout Gifts</strong> in the app: choose
+          <strong>Automatic discount</strong>, pick the gift products and set the minimum.</li>
+        <li>Switch on the theme embed: in Shopify go to <strong>Online Store &gt; Themes &gt;
+          Customize &gt; App embeds</strong>, turn on <strong>Smart Gifts in the cart</strong>
+          and save. The app's gift list has a <strong>Switch on in theme</strong> link that opens
+          this page for you.</li>
+        <li>Check it: add products until the cart meets the minimum. The gift appears in the cart
+          and cart drawer at no charge, and comes out again if the cart drops below the minimum.</li>
+      </ol>
+      <p><strong>Shopify Plus, in addition:</strong></p>
+      <ol>
+        <li>In Shopify's checkout editor, add the <strong>Smart Gifts</strong> app block to the
+          <strong>Order summary</strong> of the checkout page and save.</li>
+        <li>The block adds and removes gifts inside checkout as well. It is what makes gifts
+          unlocked by a <a href="#coupon-gifts">discount code</a>, gifts the
+          <a href="#customer-choice-gifts">customer chooses</a>, and orders placed with
+          <strong>Buy it now</strong> or express buttons (which skip the cart) work.</li>
+      </ol>
+      <div class="docs-table-wrap">
+        <table>
+          <thead><tr><th>Gift type</th><th>Basic, Shopify, Advanced</th><th>Shopify Plus</th></tr></thead>
+          <tbody>
+            <tr><td>Automatic gift, added in the cart</td><td>Yes, with the theme embed</td><td>Yes, theme embed and checkout block</td></tr>
+            <tr><td>Gift unlocked by a discount code</td><td>Discount applies; the shopper or your theme adds the gift</td><td>Yes, checkout block</td></tr>
+            <tr><td>Customer chooses the gift</td><td>No</td><td>Yes, checkout block</td></tr>
+            <tr><td>Buy it now and express checkouts</td><td>No gift (the cart is skipped)</td><td>Yes, checkout block</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h3 id="automatic-gifts">Automatic gifts</h3>
       <p>
@@ -637,7 +667,8 @@
         <li>Gift discounts always combine with product, order and shipping discounts. There is no setting to change this.</li>
         <li>A minimum is a purchase amount or a number of items, counted across the whole cart, specific products, or specific collections.</li>
         <li>On paid plans a gift can be limited to specific customers or customer segments. On Starter every gift is open to all customers.</li>
-        <li>You can duplicate a gift from its list page, which is the quickest way to start a variation of a working campaign.</li>
+        <li><strong>Clone</strong> on the gift list opens a filled-in copy that is not saved yet, so you can change the dates or limit it to one test customer before it goes live. Nothing exists in Shopify until you press Save.</li>
+        <li>When several automatic gifts apply at once and share a gift product, the shopper gets that product once, free.</li>
         <li>After you change the gift products on a discount, save it again so checkout picks up the new setup.</li>
       </ul>
 
@@ -648,14 +679,27 @@
         message above the options is editable, and you can show or hide each gift's price.
       </p>
 
-      <h3 id="cart-page-gifts">Gifts on the cart page</h3>
+      <h3 id="cart-page-gifts">Gifts on the cart page, for theme developers</h3>
       <p>
-        A theme developer can apply a gift code on the cart page instead of waiting for
-        checkout. The theme looks up the code at <code>/apps/scw/gift?code=YOURCODE</code> on
-        your store's domain, adds the gift with the line properties it gets back, then applies
-        the code and reads <code>discount_codes[].applicable</code> from <code>/cart.js</code>.
-        Keep the checkout block placed, because nothing removes a gift on the cart page. See
-        the <a href="/blog/shopify-free-gift-cart-page/">cart page gift guide</a>.
+        Most stores need nothing here: the <strong>Smart Gifts in the cart</strong> embed does it.
+        For a custom cart, two lookups on your store's domain:
+      </p>
+      <ul>
+        <li><strong>Automatic gifts:</strong> <code>POST /apps/scw/gift</code> with the
+          <code>/cart.js</code> lines (<code>variant_id</code>, <code>product_id</code>,
+          <code>quantity</code>, <code>original_line_price</code> as <code>line_price</code>,
+          <code>properties</code>) and <code>Shopify.currency.rate</code> as
+          <code>currency_rate</code>. The answer's <code>add</code> list is the set of gifts the
+          cart should hold, each once, with the line properties to use. Remove any line with
+          <code>_scw_gift</code> that is not in it.</li>
+        <li><strong>Gift codes:</strong> <code>GET /apps/scw/gift?code=YOURCODE</code>, add the gift
+          with the line properties it gets back, then apply the code and read
+          <code>discount_codes[].applicable</code> from <code>/cart.js</code>.</li>
+      </ul>
+      <p>
+        Without Shopify Plus nothing at checkout removes a gift, so a custom cart must take gifts
+        out itself when the cart stops qualifying. See the
+        <a href="/blog/shopify-free-gift-cart-page/">cart page gift guide</a>.
       </p>
 
       <h2 id="upsells">Upsells</h2>
@@ -1233,9 +1277,10 @@
       <p>
         No. Shipping and payment rules, gift discounts and Results work on every Shopify plan.
         The Thank you and Order status page widgets and order editing work on every plan except
-        Shopify's Starter plan. Plus is needed for
-        widgets on the checkout page itself, for adding gifts to the cart at checkout, and for
-        checkout branding, because Shopify only allows those on Plus.
+        Shopify's Starter plan. Automatic gifts are added in the cart on every plan with the
+        Smart Gifts theme embed. Plus is needed for widgets on the checkout page itself
+        (including gift codes and letting the customer choose a gift) and for checkout branding,
+        because Shopify only allows those on Plus.
       </p>
 
       <h3>Can I customize customer account pages without Shopify Plus?</h3>
@@ -1305,7 +1350,7 @@
   <footer class="footer">
     <div class="container">
       <p class="footer__statement">
-        Smart Checkout Widgets is checkout customization for every Shopify store — rules everywhere, <em>gifts</em> on Plus.
+        Smart Checkout Widgets is checkout customization for every Shopify store — rules and <em>gifts</em> everywhere.
       </p>
       <div class="footer__row">
         <div class="footer__col">

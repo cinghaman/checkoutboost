@@ -93,7 +93,7 @@ f'''
 <h3>Smart Checkout Widgets: no new payments</h3>
 <p>Customers can change the address, email, phone or note, swap to a same-price variant, lower a quantity or cancel, for 15 minutes to 24 hours. Orders can be held from fulfillment until the window closes, and a Shopify Flow trigger tells your team.</p>
 {fig('app-order-editing-settings','Order editing settings with shipping address, quantity, swap, email and phone, and order note ticked','What you can switch on, from our settings page.')}
-<p>The same $99 covers payment and shipping rules, a delivery date calendar, gifts and upsells in checkout on Plus, a survey and customer account blocks.</p>
+<p>The same $99 covers payment and shipping rules, a delivery date calendar, automatic free gifts, upsells in checkout on Plus, a survey and customer account blocks.</p>
 {fig('split-shipping-holds','A Shopify order with two packages, each on hold until the edit window ends','Each package is held until the edit window ends.')}
 <h2>Work out your own number</h2>
 <ol class="post-steps">

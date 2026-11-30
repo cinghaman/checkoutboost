@@ -60,7 +60,7 @@ COMPARE_FAQS = [
     },
     {
         "q": "Do checkout gift apps require Shopify Plus?",
-        "a": "Native checkout UI extensions for gifts and upsells typically require Shopify Plus. Thank You and Order Status content widgets may be available on all plans — verify on each app listing.",
+        "a": "Not always. Native checkout UI extensions for gifts and upsells typically require Shopify Plus, but a gift can be added in the cart on any plan, as Smart Checkout Widgets does with its Smart Gifts in the cart theme app embed. Thank You and Order Status content widgets may be available on all plans — verify on each app listing.",
     },
     {
         "q": "How is Smart Checkout Widgets priced?",
@@ -79,7 +79,7 @@ ARTICLE_META = {
             },
             {
                 "q": "Do automatic checkout gifts require Shopify Plus?",
-                "a": "Checkout UI for gifts typically requires Shopify Plus checkout extensibility. Confirm requirements on the Smart Checkout Widgets Shopify App Store listing for your store type.",
+                "a": "No. On every Shopify plan the app adds the gift to the cart, at no charge, once the cart reaches the minimum, and takes it out if the cart drops below it. Gifts unlocked by a discount code, a choice of gifts and gifts on Buy it now checkouts need Shopify Plus.",
             },
         ],
     },

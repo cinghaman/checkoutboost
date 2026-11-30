@@ -39,7 +39,7 @@ NAV = """  <a class="skip-link" href="#main-content">Skip to content</a>
 FOOTER = """  <footer class="footer">
     <div class="container">
       <p class="footer__statement">
-        Smart Checkout Widgets is checkout customization for every Shopify store — rules everywhere, <em>gifts</em> on Plus.
+        Smart Checkout Widgets is checkout customization for every Shopify store — rules and <em>gifts</em> everywhere.
       </p>
       <div class="footer__row">
         <div class="footer__col">
@@ -160,7 +160,7 @@ def render(
       <div class="container">
         <div class="inner-cta__panel">
           <h2>Ready to upgrade your checkout?</h2>
-          <p>Install Smart Checkout Widgets free: payment and shipping rules and Thank you page blocks on every Shopify plan, plus gifts and upsells in checkout on Plus.</p>
+          <p>Install Smart Checkout Widgets free: payment and shipping rules, Thank you page blocks and automatic free gifts on every Shopify plan, plus upsells in checkout on Plus.</p>
           <div class="section-cta" style="justify-content: center; border: 0; padding-top: 0; margin-top: 0;">
             <a class="btn btn-primary" href="https://apps.shopify.com/smart-checkout-widgets" target="_blank" rel="noopener noreferrer">Install on Shopify</a>
             <a class="btn btn-secondary" href="/blog/">More articles</a>
