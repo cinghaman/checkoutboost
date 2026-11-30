@@ -127,7 +127,7 @@ def inner_cta(primary="Install on Shopify", primary_href="https://apps.shopify.c
       <div class="container">
         <div class="inner-cta__panel">
           <h2>Ready to upgrade your checkout?</h2>
-          <p>Install Smart Checkout Widgets free: payment and shipping rules, Thank you page blocks and automatic free gifts on every Shopify plan, plus upsells in checkout on Plus.</p>
+          <p>Install Smart Checkout Widgets free: payment and shipping rules, Thank you page blocks, automatic free gifts, and a progress bar and upsells in the cart on every Shopify plan, plus upsells in checkout on Plus.</p>
           <div class="section-cta" style="justify-content: center; border: 0; padding-top: 0; margin-top: 0;">
             <a class="btn btn-primary" href="{primary_href}" target="_blank" rel="noopener noreferrer">{primary}</a>
             {sec}

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Documentation | Smart Checkout Widgets for Shopify</title>
-  <meta name="description" content="Smart Checkout Widgets docs: set up checkout gifts, upsell rules, shipping and payment method rules, order editing, branding, AI assistants and order limits.">
+  <meta name="description" content="Smart Checkout Widgets docs: set up checkout gifts, upsell rules, the cart progress bar and upsells, shipping and payment method rules, order editing, branding, AI assistants and order limits.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://smartcheckoutwidgets.com/docs/">
   <link rel="describedby" href="/llms.txt" type="text/plain" title="llms.txt">
@@ -367,7 +367,7 @@
   <header class="page-hero">
     <div class="page-hero-copy">
       <h1>Smart Checkout Widgets</h1>
-      <p>How to set up shipping and payment rules, checkout widgets, the post-purchase survey, gifts, order editing and checkout branding.</p>
+      <p>How to set up shipping and payment rules, checkout widgets, the progress bar and upsells on your store, the post-purchase survey, gifts, order editing and checkout branding.</p>
     </div>
   </header>
 
@@ -383,6 +383,7 @@
         <li><a href="#survey">Post-purchase survey</a></li>
         <li><a href="#gifts">Checkout gifts</a></li>
         <li><a href="#upsells">Upsells</a></li>
+        <li><a href="#online-store">Progress bar and upsells on your store</a></li>
         <li><a href="#shipping-rules">Shipping method rules</a></li>
         <li><a href="#payment-rules">Payment method rules</a></li>
         <li><a href="#delivery-dates">Delivery dates</a></li>
@@ -478,13 +479,13 @@
             <tr><td>Custom banner</td><td>An image with text above, below or beside it, and an optional link.</td><td>All</td></tr>
             <tr><td>Custom content</td><td>Free-form content where a banner is too rigid.</td><td>All</td></tr>
             <tr><td>Accordion</td><td>Collapsible sections, such as a returns policy or delivery questions.</td><td>All</td></tr>
-            <tr><td>Upsell</td><td>Offers more products. See <a href="#upsells">Upsells</a>.</td><td>All</td></tr>
+            <tr><td>Upsell</td><td>Offers more products. See <a href="#upsells">Upsells</a>.</td><td>All, and the <a href="#online-store">online store</a></td></tr>
             <tr><td>Post-purchase survey</td><td>Asks buyers what led them to purchase. See <a href="#survey">Post-purchase survey</a>.</td><td>Thank you</td></tr>
             <tr><td>Consent check</td><td>A checkbox buyers must tick, for terms or age confirmation.</td><td>Checkout (Plus)</td></tr>
             <tr><td>Custom fields</td><td>Extra inputs saved to the order.</td><td>Checkout (Plus)</td></tr>
             <tr><td>Line item fields</td><td>Inputs per product, such as engraving text or a gift note.</td><td>Checkout (Plus)</td></tr>
             <tr><td>Line item options</td><td>Lets buyers change variant or quantity inside checkout.</td><td>Checkout (Plus)</td></tr>
-            <tr><td>Progress bar</td><td>Progress toward a cart value, such as free shipping.</td><td>Checkout (Plus)</td></tr>
+            <tr><td>Progress bar</td><td>Progress toward a cart value, such as free shipping.</td><td>Checkout (Plus), and the <a href="#online-store">online store</a> on every plan</td></tr>
             <tr><td>Stock urgency</td><td>Pro plan. See below.</td><td>Checkout (Plus)</td></tr>
           </tbody>
         </table>
@@ -495,6 +496,11 @@
         store. The others write to the cart or the checkout and only do their job before the
         order is placed, which is why they need Plus. The editor marks them "Plus checkout only"
         when your store is not on Plus.
+      </p>
+      <p>
+        The Progress bar and Upsell also show on your online store, on every Shopify plan: in
+        the cart drawer, on the cart page, on product pages and in a popup after add to cart.
+        See <a href="#online-store">Progress bar and upsells on your store</a>.
       </p>
       <p>
         Upsell, Custom fields, Line item fields, Line item options and Progress bar can have
@@ -730,11 +736,67 @@
         <li><strong>Testing.</strong> The cart tester shows which rules match products and a cart total you pick.</li>
       </ul>
       <p>
-        Offer discounts need the Add button in checkout, so they apply on Shopify Plus. If a
+        Offer discounts need one of the app's Add buttons: in checkout on Shopify Plus, or on
+        your <a href="#online-store">online store</a> on every plan. If a
         store has an order discount that doesn't combine with product discounts, Shopify can
         drop the upsell discount. <a href="/blog/shopify-discount-disappears-at-checkout/">Here's how to check</a>.
         You can also fill the widget with Shopify's own product recommendations.
       </p>
+
+      <h2 id="online-store">Progress bar and upsells on your store</h2>
+      <p>
+        The Progress bar and Upsell widgets you made for checkout also show on your online
+        store, on every Shopify plan. There is nothing new to set up: the store shows the same
+        target, messages, colours, conditions, products, rules and rule discounts. Change a
+        widget in the app and the store follows within a minute. For most stores this is the
+        only place shoppers see these widgets before paying, because the checkout page needs
+        Shopify Plus.
+      </p>
+      <p>Switch them on in <strong>Online Store &gt; Themes &gt; Customize</strong>:</p>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead>
+            <tr><th>What</th><th>Where in the theme editor</th><th>Shows</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Cart progress and upsells</td><td>App embeds</td><td>The Progress bar at the top of the cart drawer and the cart page, and the Upsell above the drawer's checkout button and below the cart page items. Each can be switched off.</td></tr>
+            <tr><td>Upsell popup</td><td>App embeds</td><td>A popup with the Upsell's offers after a shopper adds a product, and, if you switch on exit intent, when they seem about to leave.</td></tr>
+            <tr><td>Progress bar</td><td>Add block, Apps</td><td>The Progress bar wherever you place it, for example on the product page.</td></tr>
+            <tr><td>Upsell</td><td>Add block, Apps</td><td>The Upsell wherever you place it, usually the product page, as a list, a grid or a slider.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="online-store-product-page">On the product page</h3>
+      <p>
+        Put the Upsell block inside the product's own column: in Horizon, the
+        <strong>Details</strong> group (Add block &gt; Apps, under Buy buttons); in Dawn, among
+        the Product information blocks. Added to the section itself, it runs the full width of
+        the page under the product.
+      </p>
+      <ul>
+        <li><strong>Layout:</strong> a list with one product per row, a grid, or a slider that scrolls in one row with arrows. Grid and slider take 2 to 4 <strong>products per row</strong>, and show two in a narrow space such as a phone.</li>
+        <li>The product being viewed counts as if it were in the cart, so a rule "when the cart has A, recommend B" shows B on A's page. A itself is never offered.</li>
+        <li>After an add, the button shows "Added" for a moment, then the list redraws without that product.</li>
+      </ul>
+
+      <h3 id="online-store-popup">The popup and exit intent</h3>
+      <ul>
+        <li>The popup opens after a shopper adds to cart, and only when the Upsell has something to offer. It needs a theme that adds to cart without leaving the page (a cart drawer or an "added to cart" notice). A theme set to go to the cart page shows the cart page upsell instead.</li>
+        <li>Exit intent is off by default. On computers it opens when the pointer leaves through the top of the window; on phones, after a quick scroll back up once the shopper has read down at least a screen. It opens at most once per visit, never in the first five seconds on a page, and never over an open cart drawer.</li>
+        <li>On phones the popup opens as a sheet from the bottom.</li>
+      </ul>
+
+      <h3 id="online-store-notes">Things worth knowing</h3>
+      <ul>
+        <li><strong>Which widget.</strong> Each block and embed shows your first switched-on widget of its type. With several, fill in <strong>Widget ID</strong> (shown on the widget's page in the app). A widget that is switched off, outside its show dates, or paused for your plan's order limit shows nothing, as at checkout.</li>
+        <li><strong>Prices</strong> are in the shopper's own currency and market price. A rule discount shows against the full price and is applied by the same upsell discount as checkout uses, so it holds at checkout.</li>
+        <li><strong>Sold out:</strong> the store never offers a product or variant that can't be bought.</li>
+        <li><strong>Empty cart:</strong> nothing shows in the drawer or on the cart page while the cart is empty, so your theme's own empty state stands alone.</li>
+        <li><strong>Shipping conditions:</strong> a Progress bar's country condition uses the country the shopper is shopping in, because the store has no shipping address yet. State or province conditions act as they do at checkout before an address is entered: "is" does not match and "is not" does.</li>
+        <li><strong>Looks:</strong> the bar and upsells take your theme's font, text colour, button colours and corner radius, and line up with the drawer's own padding.</li>
+        <li><strong>Themes:</strong> Dawn, Horizon (Shopify's default theme) and themes built like them work with no setup, including Dawn's "added to cart" notice. The bar and upsells update as the cart changes, with no page reload. On other themes, the embed's <strong>Placement</strong> fields take a CSS selector inside the drawer to place them after.</li>
+      </ul>
 
       <h2 id="shipping-rules">Shipping method rules</h2>
       <p>
@@ -1189,7 +1251,7 @@
       <ul>
         <li>Address conditions accept comma-separated values and match any of them, so <code>PL, DE, FR</code> is one condition rather than three.</li>
         <li>ZIP / postal code has <strong>is in range</strong> and <strong>is not in range</strong> for numeric postcodes: <code>2000-2999</code>, <code>0800 to 0899</code>, or a list such as <code>2000-2999, 4000, 6000-6999</code>. Leading zeros count, and a US ZIP+4 such as <code>02139-1234</code> matches <code>02000-02999</code>. Postcodes with letters (UK, Canada) are never in a numeric range; use <strong>starts with</strong> for those. Polish codes carry their own hyphen, so write a range of them with "to": <code>00-001 to 09-999</code>.</li>
-        <li>A customer tag condition checks one tag. Add another condition for a second tag. Product tag and collection can each appear once per rule.</li>
+        <li>A customer tag condition takes one tag or several separated by commas, and matches a customer with any of them: <code>VIP, wholesale</code>. Product tag and collection can each appear once per rule.</li>
         <li>Dates use your store's local date, written YYYY-MM-DD. <strong>Is on or after</strong> starts matching that morning and keeps matching, and <strong>is before</strong> stops the day before, so a rule can switch over on its own. <strong>Is between</strong> takes two dates with "to", such as <code>2026-12-15 to 2026-12-24</code>, and includes both days. <strong>Is</strong> and <strong>is not</strong> take one date or a comma-separated list.</li>
         <li>Tag, order count and total spent need a signed-in customer. They never match a guest checkout, because there is no customer record to read.</li>
         <li>Missing data never matches. If checkout hasn't collected a value yet, conditions on it are false, including negative ones: "City is not Warsaw" is false when no city has been entered.</li>
@@ -1278,7 +1340,8 @@
         No. Shipping and payment rules, gift discounts and Results work on every Shopify plan.
         The Thank you and Order status page widgets and order editing work on every plan except
         Shopify's Starter plan. Automatic gifts are added in the cart on every plan with the
-        Smart Gifts theme embed. Plus is needed for widgets on the checkout page itself
+        Smart Gifts theme embed, and the Progress bar and Upsell show on the online store (cart
+        drawer, cart page, product page and an add-to-cart popup) on every plan. Plus is needed for widgets on the checkout page itself
         (including gift codes and letting the customer choose a gift) and for checkout branding,
         because Shopify only allows those on Plus.
       </p>
