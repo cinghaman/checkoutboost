@@ -108,6 +108,11 @@ SPECS = {
         "lines": ["Days left to return,", "on the order page"],
         "accent": COMPANION,
     },
+    "shopify-holiday-shipping-cutoff-checkout-message": {
+        "eyebrow": "Holiday shipping",
+        "lines": ["Christmas cutoff message", "in Shopify checkout"],
+        "accent": ACCENT,
+    },
 }
 
 SLUG_TO_OG = {
