@@ -1079,7 +1079,7 @@
             <tr><td>Store credit</td><td>The customer's Shopify store credit balance. Hidden when there is none.</td><td>Profile, Orders</td></tr>
             <tr><td>Discount code</td><td>A code to copy, with a button that applies it and opens the store, or copies a link to share</td><td>Profile, Orders, Order status, announcement bar</td></tr>
             <tr><td>Profile fields</td><td>Your own questions: text, a date or a choice</td><td>Profile</td></tr>
-            <tr><td>Return window</td><td>Days left to return, counted from delivery (or shipping when no delivery was reported), and final-sale items by product tag. When an order ships in several packages, it waits for the last one.</td><td>Order status</td></tr>
+            <tr><td>Return window</td><td>Days left to return, counted from delivery (or shipping when no delivery was reported), and final-sale items by product tag. When an order ships in several packages, it waits for the last one. <a href="#account-return-window">Details</a></td><td>Order status</td></tr>
             <tr><td>Get help with an order</td><td>A button on each order: your answers for the order's stage, then a topic and message</td><td>Order menu</td></tr>
             <tr><td>Reorder items</td><td>A button on each order: pick items and quantities, then go to checkout</td><td>Order menu</td></tr>
           </tbody>
@@ -1141,6 +1141,36 @@
         <strong>Reorder items</strong> lists the order's products that are still for sale, with a
         quantity for each. The customer unticks what they don't want and goes to checkout with the
         rest. Shopify's Buy again adds the whole order instead.
+      </p>
+
+      <h3 id="account-return-window">Return window</h3>
+      <p>
+        You type the number of days in the block, under <strong>Days to return, counted from
+        delivery</strong>. The app does not read Shopify's return rules, so if you set those up,
+        enter the same number in both places.
+      </p>
+      <p>
+        The clock starts when the last package is delivered. When no carrier reported a delivery, it
+        starts when the last package shipped, so the window may close a little early but never
+        later than you promised. Until every package has shipped, the block says how many days the
+        customer will have once the order arrives. After the window closes, it says the date returns
+        closed.
+      </p>
+      <p>
+        The block does not start a return by itself. Add a <strong>Returns link</strong> (your
+        returns portal or policy page) and its text, such as <em>Start a return</em>, and the link
+        shows while the window is open. It is hidden once returns close. If you use Shopify's
+        self-serve returns, Shopify adds its own return request button to the same page, so you can
+        leave the link empty.
+      </p>
+      <p>
+        Items whose product has your final-sale tag (<code>final-sale</code> by default) are listed
+        as not returnable. Leave the tag empty to skip that line.
+      </p>
+      <p>
+        Only the customer who placed the order sees the block, signed in to their account. Someone
+        who received the order as a gift doesn't see it, so if many of your December orders are
+        gifts, put your return terms on the packing slip or gift note as well.
       </p>
 
       <h3 id="account-profile-fields">Profile fields</h3>

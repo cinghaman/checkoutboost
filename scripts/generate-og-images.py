@@ -103,6 +103,11 @@ SPECS = {
         "lines": ["How did you hear about us?", "Ask on the Thank you page"],
         "accent": COMPANION,
     },
+    "shopify-return-window-days-left-order-page": {
+        "eyebrow": "Customer accounts",
+        "lines": ["Days left to return,", "on the order page"],
+        "accent": COMPANION,
+    },
 }
 
 SLUG_TO_OG = {
