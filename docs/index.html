@@ -80,7 +80,7 @@
       "name": "Does this require Shopify Plus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Shipping and payment rules, gift discounts and Results work on every Shopify plan. The Thank you and Order status page widgets and order editing work on every plan except Shopify's Starter plan. Automatic gifts are added in the cart on every plan with the Smart Gifts theme embed. Plus is needed for widgets on the checkout page itself (including gift codes and letting the customer choose a gift) and for checkout branding, because Shopify only allows those on Plus."
+        "text": "No. Shipping and payment rules, gift discounts, the Thank you and Order status page widgets and order editing work on Shopify Basic and up. Shopify's Starter plan can't run them. Automatic gifts are added in the cart on Basic and up with the Smart Gifts theme embed. Plus is needed for widgets on the checkout page itself (including gift codes and letting the customer choose a gift) and for checkout branding, because Shopify only allows those on Plus."
       }
     },
     {
@@ -128,7 +128,7 @@
       "name": "Can I require a delivery date?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on any paid app plan and every Shopify plan. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See Requiring a date."
+        "text": "Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See Requiring a date."
       }
     },
     {
@@ -416,12 +416,12 @@
         <table class="docs-table">
           <thead><tr><th>Section</th><th>What it does</th><th>Where it works</th></tr></thead>
           <tbody>
-            <tr><td>Widgets</td><td>Blocks you place in checkout or on the Thank you and Order status pages.</td><td>Every Shopify plan on Thank you and Order status; the checkout page needs Plus</td></tr>
-            <tr><td>Checkout Gifts</td><td>Free products given by an automatic discount or a discount code.</td><td>Every Shopify plan: automatic gifts are added in the cart with the theme embed. Gift codes, customer choice and Buy it now need Plus</td></tr>
-            <tr><td>Payment Customizations</td><td>Hide, rename or reorder payment methods.</td><td>Every Shopify plan</td></tr>
-            <tr><td>Shipping Customizations</td><td>Hide, rename or reorder delivery options.</td><td>Every Shopify plan</td></tr>
-            <tr><td>Delivery Dates</td><td>Lets shoppers choose a delivery or pickup date before they check out. Paid plans.</td><td>Every Shopify plan</td></tr>
-            <tr><td>Order Editing</td><td>Lets customers change their own order after buying. Pro plan.</td><td>Every Shopify plan</td></tr>
+            <tr><td>Widgets</td><td>Blocks you place in checkout or on the Thank you and Order status pages.</td><td>Shopify Basic and up on Thank you and Order status; the checkout page needs Plus</td></tr>
+            <tr><td>Checkout Gifts</td><td>Free products given by an automatic discount or a discount code.</td><td>Shopify Basic and up: automatic gifts are added in the cart with the theme embed. Gift codes, customer choice and Buy it now need Plus</td></tr>
+            <tr><td>Payment Customizations</td><td>Hide, rename or reorder payment methods.</td><td>Shopify Basic and up</td></tr>
+            <tr><td>Shipping Customizations</td><td>Hide, rename or reorder delivery options.</td><td>Shopify Basic and up</td></tr>
+            <tr><td>Delivery Dates</td><td>Lets shoppers choose a delivery or pickup date before they check out. Paid plans.</td><td>Shopify Basic and up</td></tr>
+            <tr><td>Order Editing</td><td>Lets customers change their own order after buying. Pro plan.</td><td>Shopify Basic and up</td></tr>
             <tr><td>Customer Accounts</td><td>Blocks for the pages signed-in customers see. Paid plans.</td><td>Every Shopify plan, with the new customer accounts</td></tr>
             <tr><td>AI Assistants</td><td>Connects an assistant that supports MCP, view only or with permission to edit.</td><td>Every Shopify plan</td></tr>
             <tr><td>Results</td><td>Orders, revenue, gifts, upsells and survey answers over the last 7, 30 or 90 days.</td><td>Every Shopify plan</td></tr>
@@ -430,8 +430,9 @@
         </table>
       </div>
       <p>
-        "Every Shopify plan" here means Basic and up. Shopify's Starter plan can't run the
-        Thank you and Order status page blocks, so widgets and order editing don't work on it.
+        Shopify's Starter plan can't run app functions or the Thank you and Order status page
+        blocks, so rules, gifts, delivery dates, widgets and order editing don't work on it. They
+        need Basic, Shopify, Advanced or Plus.
       </p>
       <p>
         Widgets add something to the page as soon as you place them. Shipping and payment rules
@@ -485,20 +486,20 @@
             <tr><td>Custom fields</td><td>Extra inputs saved to the order.</td><td>Checkout (Plus)</td></tr>
             <tr><td>Line item fields</td><td>Inputs per product, such as engraving text or a gift note.</td><td>Checkout (Plus)</td></tr>
             <tr><td>Line item options</td><td>Lets buyers change variant or quantity inside checkout.</td><td>Checkout (Plus)</td></tr>
-            <tr><td>Progress bar</td><td>Progress toward a cart value, such as free shipping.</td><td>Checkout (Plus), and the <a href="#online-store">online store</a> on every plan</td></tr>
+            <tr><td>Progress bar</td><td>Progress toward a cart value, such as free shipping.</td><td>Checkout (Plus), and the <a href="#online-store">online store</a> on Basic and up</td></tr>
             <tr><td>Stock urgency</td><td>Pro plan. See below.</td><td>Checkout (Plus)</td></tr>
           </tbody>
         </table>
       </div>
       <p>
         Shopify only lets Plus stores add apps to the checkout page itself. The Thank you and
-        Order status pages are open to every plan, so the widgets marked "All" work on any
-        store. The others write to the cart or the checkout and only do their job before the
+        Order status pages are open to every plan from Basic up, so the widgets marked "All" work
+        on any of those stores. The others write to the cart or the checkout and only do their job before the
         order is placed, which is why they need Plus. The editor marks them "Plus checkout only"
         when your store is not on Plus.
       </p>
       <p>
-        The Progress bar and Upsell also show on your online store, on every Shopify plan: in
+        The Progress bar and Upsell also show on your online store, on Shopify Basic and up: in
         the cart drawer, on the cart page, on product pages and in a popup after add to cart.
         See <a href="#online-store">Progress bar and upsells on your store</a>.
       </p>
@@ -605,12 +606,12 @@
       <h2 id="gifts">Checkout gifts</h2>
       <p>
         Gifts are Shopify discounts that make a product free. Automatic gifts are added to the
-        cart and taken out again for the shopper on every Shopify plan; Shopify Plus adds gifts
+        cart and taken out again for the shopper on Shopify Basic and up; Shopify Plus adds gifts
         in checkout too.
       </p>
 
       <h3 id="gift-setup">Set up gifts</h3>
-      <p><strong>Every Shopify plan</strong> (Basic, Shopify, Advanced and Plus):</p>
+      <p><strong>Shopify Basic and up</strong> (Basic, Shopify, Advanced and Plus):</p>
       <ol>
         <li>Create the gift under <strong>Checkout Gifts</strong> in the app: choose
           <strong>Automatic discount</strong>, pick the gift products and set the minimum.</li>
@@ -711,7 +712,7 @@
       <h2 id="upsells">Upsells</h2>
       <p>
         The upsell widget offers more products. In checkout, buyers add them without leaving
-        the page. On the Thank you and Order status pages, which every plan can use, each offer
+        the page. On the Thank you and Order status pages, which every plan from Basic up can use, each offer
         links to a new cart with that product, as a "buy again" offer.
       </p>
       <p>
@@ -737,7 +738,7 @@
       </ul>
       <p>
         Offer discounts need one of the app's Add buttons: in checkout on Shopify Plus, or on
-        your <a href="#online-store">online store</a> on every plan. If a
+        your <a href="#online-store">online store</a> on Basic and up. If a
         store has an order discount that doesn't combine with product discounts, Shopify can
         drop the upsell discount. <a href="/blog/shopify-discount-disappears-at-checkout/">Here's how to check</a>.
         You can also fill the widget with Shopify's own product recommendations.
@@ -746,7 +747,7 @@
       <h2 id="online-store">Progress bar and upsells on your store</h2>
       <p>
         The Progress bar and Upsell widgets you made for checkout also show on your online
-        store, on every Shopify plan. There is nothing new to set up: the store shows the same
+        store, on Shopify Basic and up. There is nothing new to set up: the store shows the same
         target, messages, colours, conditions, products, rules and rule discounts. Change a
         widget in the app and the store follows within a minute. For most stores this is the
         only place shoppers see these widgets before paying, because the checkout page needs
@@ -926,7 +927,7 @@
       <p>
         Shoppers choose shipping, local delivery or pickup and a date, and a time window if you
         offer them, on the product page, in the cart or in the cart drawer. The choice is saved on the order. It is part of the paid
-        plans and works on every Shopify plan. The
+        plans and works on Shopify Basic and up. The
         <a href="https://youtu.be/BSDABRPDLUI" target="_blank" rel="noopener">video</a> shows it.
       </p>
       <p>
@@ -1000,7 +1001,7 @@
       <h2 id="order-editing">Order editing</h2>
       <p>
         Order editing is part of the Pro plan. It runs on the Thank you and Order status pages
-        rather than in checkout, so it works on every Shopify plan except Shopify's Starter plan. Customers can change their
+        rather than in checkout, so it works on Shopify Basic and up. Customers can change their
         own order there for 15 minutes to 24 hours after they buy, with a countdown. Development stores can use it for
         free while testing.
       </p>
@@ -1367,11 +1368,11 @@
 
       <h3>Does this require Shopify Plus?</h3>
       <p>
-        No. Shipping and payment rules, gift discounts and Results work on every Shopify plan.
-        The Thank you and Order status page widgets and order editing work on every plan except
-        Shopify's Starter plan. Automatic gifts are added in the cart on every plan with the
-        Smart Gifts theme embed, and the Progress bar and Upsell show on the online store (cart
-        drawer, cart page, product page and an add-to-cart popup) on every plan. Plus is needed for widgets on the checkout page itself
+        No. Shipping and payment rules, gift discounts, the Thank you and Order status page
+        widgets and order editing work on Shopify Basic and up. Shopify's Starter plan can't run
+        them. Automatic gifts are added in the cart with the Smart Gifts theme embed, and the
+        Progress bar and Upsell show on the online store (cart drawer, cart page, product page
+        and an add-to-cart popup), on Basic and up too. Plus is needed for widgets on the checkout page itself
         (including gift codes and letting the customer choose a gift) and for checkout branding,
         because Shopify only allows those on Plus.
       </p>
@@ -1405,7 +1406,7 @@
       <p>Yes. Add time windows to shipping, local delivery or pickup, each on the days you choose, and customers pick one after the date. The time is saved on the order. See <a href="#delivery-dates-times">Time windows</a>.</p>
 
       <h3>Can I require a delivery date?</h3>
-      <p>Yes, on any paid app plan and every Shopify plan. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See <a href="#delivery-dates-required">Requiring a date</a>.</p>
+      <p>Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See <a href="#delivery-dates-required">Requiring a date</a>.</p>
 
       <h3>Can I start a Shopify Flow workflow when a customer edits an order?</h3>
       <p>Yes, with the trigger <a href="#order-editing-flow">Customer edited an order</a>.</p>
