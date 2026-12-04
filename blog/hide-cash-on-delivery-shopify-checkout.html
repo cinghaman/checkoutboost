@@ -51,7 +51,7 @@
     "https://smartcheckoutwidgets.com/images/og/hide-cash-on-delivery-shopify-checkout.webp"
   ],
   "datePublished": "2026-09-09",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-04",
   "author": {
     "@type": "Organization",
     "name": "Smart Checkout Widgets",
@@ -96,7 +96,7 @@
       "name": "Do payment method rules require Shopify Plus?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. They run as a Shopify Function, which is available on every Shopify plan from Basic up."
+        "text": "No. They run as a Shopify Function, which is available on every Shopify plan from Basic up. Shopify does limit a few payment methods for every app: wallets such as Shop Pay, Apple Pay and Google Pay can be hidden but not renamed or re-ordered, and below Plus, stores in the US and Canada cannot change credit card payments. Cash on delivery is not one of them."
       }
     },
     {
@@ -181,6 +181,7 @@
   <li>Missing data never matches. Until the buyer enters an address, a country condition is false, including "country is not". Rules re-evaluate as checkout fills in.</li>
   <li>Weight conditions are in grams whatever unit your variants use.</li>
   <li>Rules are stored against your shop and applied by Shopify Functions, so a theme or checkout update does not reset them.</li>
+  <li>Shopify restricts some payment methods for every app, by plan and region, and a rule that targets one of them does nothing. Wallets such as Shop Pay, Apple Pay and Google Pay can be hidden but not renamed or re-ordered. Inside Shop Pay itself, Shopify applies no rule except to the gift card field. Below Plus, stores in the US and Canada cannot change credit card payments. Cash on delivery and other manual methods are not restricted, so every rule in this post works on Basic. See Shopify's <a href="https://shopify.dev/docs/apps/build/checkout/payments" target="_blank" rel="noopener noreferrer">payment customization limits</a>.</li>
 </ul>
 <h2>Measure it</h2>
 <p>Before you change anything, note your cash-on-delivery share of orders and its refusal rate for the last 90 days. Set the rules, wait a month, and compare. If refusals drop and total conversion holds, tighten the threshold. If conversion falls, loosen it. The rule is a dial, not a switch.</p>
@@ -194,7 +195,7 @@
           </details>
           <details class="faq-item">
             <summary>Do payment method rules require Shopify Plus?</summary>
-            <p>No. They run as a Shopify Function, which is available on every Shopify plan from Basic up.</p>
+            <p>No. They run as a Shopify Function, which is available on every Shopify plan from Basic up. Shopify does limit a few payment methods for every app: wallets such as Shop Pay, Apple Pay and Google Pay can be hidden but not renamed or re-ordered, and below Plus, stores in the US and Canada cannot change credit card payments. Cash on delivery is not one of them.</p>
           </details>
           <details class="faq-item">
             <summary>Can I show cash on delivery only to returning customers?</summary>
