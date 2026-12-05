@@ -9,7 +9,7 @@ from post_from_template import make  # noqa: E402
 SLUG = 'shopify-return-window-days-left-order-page'
 TITLE = 'Show how many days are left to return on the Shopify order page'
 DESC = ("Customers ask whether they can still return an order. A Return window block on the Order status page "
-        "counts the days from delivery, lists final-sale items and links to your returns page, on any Shopify plan.")
+        "counts the days from delivery, lists final-sale items and links to your returns page, on Shopify Basic and up.")
 OG_ALT = 'Guide: a return window with days left on the Shopify order page'
 
 BODY = '''
@@ -47,7 +47,7 @@ BODY = '''
   <li>Click Add block, pick <em>Account blocks</em>, and save the editor.</li>
 </ol>
 <p>Audience rules work here like on the other account blocks, so you can give VIP customers a longer window: make two Return window blocks, one for customers with your VIP tag and one for customers without it.</p>
-<p>The Return window is part of the Growth, Advanced and Pro plans and works on every Shopify plan with the new customer accounts. For the rest of the account pages, see <a href="/blog/customize-shopify-customer-account-pages/">how to customize Shopify customer account pages</a> and <a href="/blog/shopify-customer-account-reorder-and-help/">Reorder and Get help buttons</a>.</p>
+<p>The Return window is part of the Growth, Advanced and Pro plans and works on Shopify Basic and up with the new customer accounts. For the rest of the account pages, see <a href="/blog/customize-shopify-customer-account-pages/">how to customize Shopify customer account pages</a> and <a href="/blog/shopify-customer-account-reorder-and-help/">Reorder and Get help buttons</a>.</p>
 '''
 
 FAQS = [
@@ -60,7 +60,7 @@ FAQS = [
     ('Can a gift recipient see it?',
      'No. Only the signed-in customer who placed the order sees it. Put your return terms on the packing slip or gift note for gift orders.'),
     ('Does it need Shopify Plus?',
-     'No. It works on every Shopify plan with the new customer accounts, on the Growth, Advanced and Pro app plans.'),
+     'No. It works on Shopify Basic and up with the new customer accounts, on the Growth, Advanced and Pro app plans.'),
 ]
 
 CTAS = [
