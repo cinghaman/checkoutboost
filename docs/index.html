@@ -123,6 +123,14 @@
     },
     {
       "@type": "Question",
+      "name": "Can I see or filter orders by delivery date?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Deliveries page lists each day's orders with a pick list, every order gets Delivery date and method fields, and optional tags let you filter the Orders list. You can also add the date to Shopify's order emails. See Orders by date."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Can I require a delivery date?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -943,7 +951,7 @@
         For each way to receive an order you set the name shoppers see, the lead days, a cutoff
         time and the days of the week. Closed dates apply to all of them, up to 100 dates or
         ranges. Shoppers can book up to 365 days ahead. Times are in your store's time zone. The
-        method, date and time are saved on the order under Additional details. Month and day names follow the shopper's language.
+        method, date and time are saved on the order under Additional details, and as Delivery fields and optional tags you can filter by (see <a href="#delivery-dates-admin">Orders by date</a>). Month and day names follow the shopper's language.
       </p>
 
       <h3 id="delivery-dates-times">Time windows</h3>
@@ -995,6 +1003,72 @@
       <p>
         One date covers the whole cart.
       </p>
+
+      <h3 id="delivery-dates-admin">Orders by date: the Deliveries page, fields and tags</h3>
+      <p>
+        Shopify's order list can't show, sort or filter by Additional details, so the app gives
+        you three other ways to plan by the date your customers chose.
+      </p>
+      <ul>
+        <li><strong>Deliveries page.</strong> Open <strong>Deliveries</strong> in the app. A row
+          of the next 14 days shows how many orders each has. Each day lists its orders by
+          shipping, local delivery or pickup, with the customer, time, items and payment and
+          fulfilment status, plus a pick list adding up every item for the day. Print it, or
+          export the orders or the pick list to a spreadsheet.</li>
+        <li><strong>Delivery fields on the order.</strong> Every order with a date gets
+          <strong>Delivery date</strong>, <strong>Delivery method</strong> and, when chosen,
+          <strong>Delivery time</strong> in its Metafields card. If staff change the date in
+          Additional details, the fields follow.</li>
+        <li><strong>Order tags (optional).</strong> In Delivery Dates, under <strong>Orders in
+          Shopify admin</strong>, tick <em>Tag orders with their date and method</em>. Orders get
+          tags such as <code>Delivery: 2026-12-18</code> and <code>Method: Pickup</code>, so you
+          can filter the Orders list by <em>Tagged with</em> or use them in Shopify Flow. Each
+          date tag comes off its orders 7, 14, 30 or 90 days after the date (you choose, or
+          never), so your tag list stays short. Your own tags are never touched.</li>
+      </ul>
+      <p>
+        New orders appear on their own. For orders placed before you started, click
+        <strong>Load orders from the last 60 days</strong> at the bottom of the Deliveries page
+        once. It adds them to the page and gives them their Delivery fields (and tags, if on).
+        Shopify lets apps read the last 60 days of orders.
+      </p>
+
+      <h3 id="delivery-dates-emails">The date in Shopify's emails</h3>
+      <p>
+        Shopify's notification emails can show the chosen date. Go to Settings, Notifications,
+        open the email and click <strong>Edit code</strong>.
+      </p>
+      <p>
+        <strong>Staff New order email</strong> (Staff notifications, New order). Paste this near
+        the top of the email body, for example under the <em>New order created</em> heading:
+      </p>
+<pre><code>{% if attributes['Delivery date'] %}
+&lt;p style="font-size:16px;margin:0 0 16px;"&gt;
+  &lt;strong&gt;{{ attributes['Delivery method'] | default: 'Delivery' }}:&lt;/strong&gt;
+  {{ attributes['Delivery date'] | date: "%A, %B %-d, %Y" }}
+  {% if attributes['Delivery time'] %} · {{ attributes['Delivery time'] }}{% endif %}
+&lt;/p&gt;
+{% endif %}</code></pre>
+      <p>
+        It shows as <strong>Pickup:</strong> Friday, December 18, 2026. To see the date in your
+        inbox without opening the email, add this to the end of the <strong>Email subject</strong>:
+      </p>
+<pre><code>{% if attributes['Delivery date'] %} – {{ attributes['Delivery method'] }} {{ attributes['Delivery date'] | date: "%b %-d" }}{% endif %}</code></pre>
+      <p>
+        The subject then reads like <em>[Your store] Order #1051 placed by Robin – Pickup Dec 18</em>.
+      </p>
+      <p>
+        <strong>Customer Order confirmation email</strong> (Customer notifications, Order
+        confirmation). The same body code works there, and we recommend it: Gmail and other
+        email apps show their own "Expected by" date on order emails, taken from Shopify's
+        shipping or pickup estimate, not from the date your customer chose.
+      </p>
+      <ul>
+        <li>Shopify's preview and <strong>Send test</strong> use a sample order without a date, so the date only shows on a real order. Place a test order to check it.</li>
+        <li>Orders without a date show nothing extra, so the code is safe for every order.</li>
+        <li>If you renamed the fields, use the names shown in the order's Additional details inside <code>attributes['…']</code>.</li>
+        <li>To undo, delete the code, or click <strong>Revert to default</strong> on the email.</li>
+      </ul>
 
       <h2 id="order-editing">Order editing</h2>
       <p>
@@ -1406,6 +1480,9 @@
 
       <h3>Can customers choose a delivery time?</h3>
       <p>Yes. Add time windows to shipping, local delivery or pickup, each on the days you choose, and customers pick one after the date. The time is saved on the order. See <a href="#delivery-dates-times">Time windows</a>.</p>
+
+      <h3>Can I see or filter orders by delivery date?</h3>
+      <p>Yes. The Deliveries page lists each day's orders with a pick list, every order gets Delivery date and method fields, and optional tags let you filter the Orders list. You can also add the date to Shopify's order emails. See <a href="#delivery-dates-admin">Orders by date</a>.</p>
 
       <h3>Can I require a delivery date?</h3>
       <p>Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See <a href="#delivery-dates-required">Requiring a date</a>.</p>
