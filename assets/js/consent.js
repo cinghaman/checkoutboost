@@ -200,7 +200,7 @@
 
   var CATS = [
     { id: "necessary", name: "Strictly necessary", desc: "Keep the site and the chat assistant working: your cookie choice, Cloudflare's bot protection cookie (__cf_bm) and the chat's storage in your browser. Always on.", locked: true },
-    { id: "analytics", name: "Analytics & performance", desc: "Google Analytics cookies (_ga, _ga_*) and Microsoft Clarity cookies (_clck, _clsk, CLID and others) that show how visitors use the site. Clarity also records clicks, scrolls and mouse movement." },
+    { id: "analytics", name: "Analytics & performance", desc: "Google Analytics and Microsoft Clarity cookies that show how visitors use the site. Clarity also records clicks, scrolls and mouse movement." },
     { id: "functional", name: "Functional", desc: "We don't use any at the moment." },
     { id: "marketing", name: "Marketing & advertising", desc: "We don't use any at the moment." }
   ];
