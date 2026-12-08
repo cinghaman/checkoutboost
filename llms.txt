@@ -145,5 +145,6 @@ Thought Bulb, which builds Smart Checkout Widgets, also makes Cart Rocket, TB Bu
 ## Optional resources
 
 - [Privacy policy](https://smartcheckoutwidgets.com/privacy/): Data collection, processing, cookies, and user rights.
+- [Terms of service](https://smartcheckoutwidgets.com/terms/): Plans and billing through Shopify, refunds, acceptable use, liability, and governing law (Poland).
 - [Thought Bulb](https://thoughtbulb.dev/): Company that builds Smart Checkout Widgets.
 - [Email support](mailto:admin@thoughtbulb.dev): Product and account support.

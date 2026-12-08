@@ -167,7 +167,7 @@
       ".scw-consent{position:fixed;z-index:2147483647;left:16px;right:16px;bottom:16px;margin:0 auto;max-width:560px;" +
       "background:var(--color-paper-0,#f8f6f1);color:var(--color-ink-0,#17132b);" +
       "border:1px solid var(--color-paper-3,#dcd7cc);border-radius:var(--radius-lg,20px);" +
-      "padding:20px;font:15px/1.5 var(--font-body,'Inter',system-ui,sans-serif);box-shadow:0 16px 48px rgba(23,19,43,.18)}" +
+      "max-height:calc(100vh - 32px);overflow-y:auto;padding:20px;font:15px/1.5 var(--font-body,'Inter',system-ui,sans-serif);box-shadow:0 16px 48px rgba(23,19,43,.18)}" +
       ".scw-consent h3{margin:0 0 8px;font:700 18px/1.2 var(--font-display,'Bricolage Grotesque',system-ui,sans-serif)}" +
       ".scw-consent p{margin:0 0 14px;color:var(--color-ink-1,#4a4560)}" +
       ".scw-consent a{color:var(--color-accent,#6d4aff);text-decoration:underline}" +
@@ -192,17 +192,17 @@
       ".scw-consent .scw-decline{background:transparent;color:var(--color-ink-0,#17132b);border-color:var(--color-paper-3,#dcd7cc)}" +
       ".scw-consent .scw-save{background:transparent;color:var(--color-accent,#6d4aff);border:none;text-decoration:underline;padding:10px 6px}" +
       // Sit above the chat launcher in the bottom-right corner on narrow screens.
-      "@media (max-width:700px){.scw-consent{bottom:96px}}";
+      "@media (max-width:700px){.scw-consent{bottom:96px;max-height:calc(100vh - 112px)}}";
     var style = document.createElement("style");
     style.textContent = css;
     document.head.appendChild(style);
   }
 
   var CATS = [
-    { id: "necessary", name: "Strictly necessary", desc: "Required for the site to work. Can't be turned off.", locked: true },
-    { id: "analytics", name: "Analytics & performance", desc: "Help us understand how visitors use the site (Google Analytics and Microsoft Clarity)." },
-    { id: "functional", name: "Functional", desc: "Extra features and personalization. We don't use any at the moment." },
-    { id: "marketing", name: "Marketing & advertising", desc: "Ads and campaign measurement. We don't use any at the moment." }
+    { id: "necessary", name: "Strictly necessary", desc: "Keep the site and the chat assistant working: your cookie choice, Cloudflare's bot protection cookie (__cf_bm) and the chat's storage in your browser. Always on.", locked: true },
+    { id: "analytics", name: "Analytics & performance", desc: "Google Analytics cookies (_ga, _ga_*) and Microsoft Clarity cookies (_clck, _clsk, CLID and others) that show how visitors use the site. Clarity also records clicks, scrolls and mouse movement." },
+    { id: "functional", name: "Functional", desc: "We don't use any at the moment." },
+    { id: "marketing", name: "Marketing & advertising", desc: "We don't use any at the moment." }
   ];
 
   function showBanner(expanded) {
@@ -226,8 +226,9 @@
     el.setAttribute("aria-label", "Cookie consent");
     el.innerHTML =
       "<h3>We use cookies</h3>" +
-      "<p>With your OK, we use cookies to see how people use this site and which pages help. " +
-      "Say no and we only count visits and link clicks, with no cookies. " +
+      "<p>With your OK, we use Google Analytics and Microsoft Clarity cookies to see how people use this site. " +
+      "Say no and we only count page views and link clicks, with no cookies and without your IP address. " +
+      "Change your mind any time with Cookie preferences at the bottom of the page. " +
       "See our <a href=\"/privacy/#cookies\">Privacy Policy</a>.</p>" +
       "<div class=\"scw-consent-cats\">" + catsHtml + "</div>" +
       "<div class=\"scw-consent-btns\">" +

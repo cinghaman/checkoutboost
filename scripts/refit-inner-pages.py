@@ -8,12 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import seo  # noqa: E402
 
-FONTS = """  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+FONTS = """  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261208">
   <link rel="stylesheet" href="/style.css?v=20260925c">"""
 
-GTAG = """  <script src="/assets/js/consent.js?v=20261020d" defer></script>"""
+GTAG = """  <script src="/assets/js/consent.js?v=20261208" defer></script>"""
 
 NAV = """  <a class="skip-link" href="#main-content">Skip to content</a>
   <nav class="nav" aria-label="Primary">
@@ -68,6 +66,7 @@ FOOTER = """  <footer class="footer">
           <h5>Legal</h5>
           <ul>
             <li><a href="/privacy.html">Privacy policy</a></li>
+            <li><a href="/terms.html">Terms of service</a></li>
             <li><a href="#" data-cookie-preferences>Cookie preferences</a></li>
           </ul>
         </div>
