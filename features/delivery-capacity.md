@@ -40,7 +40,8 @@
 
 - Switching capacity on also makes a date required at checkout.
 - Buy it now and express buttons on product pages skip the cart, so checkout sends those shoppers back to pick a date.
-- Draft orders and point of sale are not blocked, though paid draft orders still use up the day.
+- Draft orders are checked too. Staff see a warning and can create the order anyway, but a customer paying by link is stopped unless you turn the checkout rules off for that link.
+- Point of sale is not checked.
 
 ## Questions
 

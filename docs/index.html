@@ -134,7 +134,7 @@
       "name": "Can I require a delivery date?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See Requiring a date."
+        "text": "Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers online orders with physical products, including checkout links and draft orders paid by link. Staff can still create a draft order without a date. Point of sale is not checked. See Requiring a date."
       }
     },
     {
@@ -393,6 +393,7 @@
         <li><a href="#shipping-rules">Shipping method rules</a></li>
         <li><a href="#payment-rules">Payment method rules</a></li>
         <li><a href="#delivery-dates">Delivery dates</a></li>
+        <li><a href="#delivery-capacity">Delivery capacity</a></li>
         <li><a href="#order-editing">Order editing</a></li>
         <li><a href="#customer-accounts">Customer accounts</a></li>
         <li><a href="#branding">Checkout branding</a></li>
@@ -986,7 +987,8 @@
         the other way round. Shopify asks for one extra permission the first time.
       </p>
       <ul>
-        <li>Draft orders, checkout links and other online sales channels are checked too, so leave it off if you sell through those. Point of sale is not checked.</li>
+        <li>Checkout links and other online sales channels are checked too, so leave it off if you sell through those. Point of sale is not checked.</li>
+        <li id="delivery-dates-draft-orders">Draft orders with physical products from your catalog are checked too. Staff see a warning and can click <strong>Ignore and create order</strong>. A customer paying by link is stopped, unless you turn on <strong>Ignore all checkout rules</strong> when you share the link.</li>
         <li>If you offer Shop Pay, Apple Pay, Google Pay or PayPal, try those buttons once after you switch it on.</li>
         <li>Keep <strong>Show on product pages</strong> on in the app embed, because Buy it now skips the cart.</li>
         <li>Digital products never need a date. If the check itself can't run, the order goes through.</li>
@@ -1025,6 +1027,11 @@
           can filter the Orders list by <em>Tagged with</em> or use them in Shopify Flow. Each
           date tag comes off its orders 7, 14, 30 or 90 days after the date (you choose, or
           never), so your tag list stays short. Your own tags are never touched.</li>
+        <li><strong>Orders you create yourself</strong> have no date. With order tags on, add the
+          tag <code>Delivery: 2026-12-21</code> (year-month-day) to the order, and
+          <code>Method: Pickup</code> or the name of your method. The app saves them on the order
+          and lists it on the Deliveries page. To change the date later, edit Additional details.
+          These dates aren't checked against closed days or your daily limit.</li>
       </ul>
       <p>
         New orders appear on their own. For orders placed before you started, click
@@ -1068,6 +1075,54 @@
         <li>Orders without a date show nothing extra, so the code is safe for every order.</li>
         <li>If you renamed the fields, use the names shown in the order's Additional details inside <code>attributes['…']</code>.</li>
         <li>To undo, delete the code, or click <strong>Revert to default</strong> on the email.</li>
+      </ul>
+
+      <h2 id="delivery-capacity">Delivery capacity</h2>
+      <p>
+        Delivery capacity limits how much each delivery or pickup date can take, counted in
+        orders or items. The calendar offers a date only when the whole cart fits, and all ways
+        to receive an order share one limit. It works with
+        <a href="#delivery-dates">Delivery dates</a>, so it is on the Growth, Advanced and Pro
+        plans and Shopify Basic and up.
+      </p>
+
+      <h3 id="delivery-capacity-setup">Setting it up</h3>
+      <ol>
+        <li>In <strong>Delivery Dates</strong>, switch the calendar on and allow the checkout rule.</li>
+        <li>Under <strong>Daily capacity</strong>, click <strong>Set up capacity</strong>.</li>
+        <li>Tick <strong>Limit how much each date can take</strong>. This also requires a date before checkout.</li>
+        <li>Under <strong>Count by</strong>, choose <strong>Items in the order</strong> or <strong>Orders</strong>, then enter your <strong>Daily limit</strong> and save.</li>
+      </ol>
+      <p>
+        When you count items, each one counts as 1. Under <strong>Units per item</strong> you can
+        change that for a variant, so a box of 12 counts as 12. Digital products and Smart Gifts
+        don't count. Orders already placed for coming dates do, if they are from the last 60 days.
+      </p>
+
+      <h3 id="delivery-capacity-holds">How long a date is held</h3>
+      <p>
+        Choosing a date holds its places for that cart, so two customers can't take the last one.
+        Adding to the cart holds nothing. <strong>Hold a chosen date for</strong> sets the time,
+        from 5 to 120 minutes (30 at first). When it runs out the places go back, and the customer
+        is asked to choose a date again with their cart kept.
+      </p>
+
+      <h3 id="delivery-capacity-days">Changing a day and setting places aside</h3>
+      <ul>
+        <li><strong>One date's limit.</strong> On the capacity calendar, type a number and click <strong>Set limit</strong>. <strong>Use daily limit</strong> undoes it.</li>
+        <li><strong>Closing a date.</strong> Close it for one way to receive an order, such as shipping, and leave pickup open.</li>
+        <li><strong>Reservations.</strong> Set places aside for an event or a large order. Add the order number once it is placed, so it isn't counted twice.</li>
+      </ul>
+      <p>
+        Lowering a limit or closing a date never changes orders already placed. Cancelled orders
+        give their places back. If the numbers look wrong, click <strong>Recount orders</strong>.
+      </p>
+
+      <h3 id="delivery-capacity-checkout">What checkout checks</h3>
+      <ul>
+        <li><strong>Buy it now and express buttons</strong> on product pages skip the cart, so nothing is held. Checkout sends those customers back to choose a date in the cart. We suggest hiding these buttons.</li>
+        <li><strong>Draft orders</strong> follow the same rules as <a href="#delivery-dates-draft-orders">Requiring a date</a>. An order staff create uses up places once it has a date.</li>
+        <li><strong>Point of sale</strong> is not checked.</li>
       </ul>
 
       <h2 id="order-editing">Order editing</h2>
@@ -1485,7 +1540,7 @@
       <p>Yes. The Deliveries page lists each day's orders with a pick list, every order gets Delivery date and method fields, and optional tags let you filter the Orders list. You can also add the date to Shopify's order emails. See <a href="#delivery-dates-admin">Orders by date</a>.</p>
 
       <h3>Can I require a delivery date?</h3>
-      <p>Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers orders with physical products, including draft orders, checkout links and other online channels. Point of sale is not checked. See <a href="#delivery-dates-required">Requiring a date</a>.</p>
+      <p>Yes, on any paid app plan and Shopify Basic and up. It is off at first and covers online orders with physical products, including checkout links and draft orders paid by link. Staff can still create a draft order without a date. Point of sale is not checked. See <a href="#delivery-dates-required">Requiring a date</a>.</p>
 
       <h3>Can I start a Shopify Flow workflow when a customer edits an order?</h3>
       <p>Yes, with the trigger <a href="#order-editing-flow">Customer edited an order</a>.</p>

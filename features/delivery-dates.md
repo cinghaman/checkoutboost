@@ -40,7 +40,7 @@
 
 - One date covers the whole cart.
 - All pickup locations share the same days, lead time and cutoff.
-- With a required date, draft orders and checkout links are checked too. Point of sale is not.
+- With a required date, checkout links and draft orders are checked too, though staff can create a draft order anyway. Point of sale is not checked.
 
 ## Questions
 
