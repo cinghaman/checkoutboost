@@ -89,6 +89,41 @@ Thought Bulb, which builds Smart Checkout Widgets, also makes Cart Rocket, TB Bu
 - [Shopify bundle apps compared (2026)](https://smartcheckoutwidgets.com/compare/shopify-bundle-apps/): Shopify Bundles, Bundler, Kaching, Fast Bundle, Simple Bundles & Kits, BOGOS and TB Bundles, by pricing model and bundle types.
 - [AI chat and shopping assistant apps for Shopify compared (2026)](https://smartcheckoutwidgets.com/compare/shopify-ai-chat-apps/): Shopify Inbox, Agentmatica, Zipchat, Tidio, Gorgias, Rep AI, Manifest AI and Intercom Fin, by what each charges for.
 
+## Smart Checkout Widgets against single-feature apps (checked December 10, 2026)
+
+- [One Shopify checkout app or seven small ones?](https://smartcheckoutwidgets.com/blog/shopify-apps-one-vs-many-2027/): Seven specialist apps priced against one.
+- [Best Shopify free shipping bar apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-free-shipping-bar-apps-2027/): Where each bar shows, what counts toward its limit, and the price.
+- [Best Shopify low stock counter apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-low-stock-apps-2027/): Product page counters against checkout badges, with prices.
+- [Best Shopify trust badge apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-trust-badge-apps-2027/): Badges and payment icons, by page, library and price.
+- [Best Shopify terms checkbox apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-terms-checkbox-apps-2027/): Cart or checkout, consent records, and what is free.
+- [Best Shopify custom field apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-custom-field-apps-2027/): Product page options against checkout fields.
+- [Best Shopify Thank you page apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-thank-you-page-apps-2027/): One-click upsells, coupons and page blocks compared.
+- [Best Shopify customer account apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-customer-account-apps-2027/): Replace the account page, or add blocks to Shopify’s own.
+- [Best Shopify VIP and store credit apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-vip-store-credit-apps-2027/): What tiers and store credit cost, from free to $199.
+- [Best Shopify reorder apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-reorder-apps-2027/): Buttons, pages and reminder emails, with prices.
+- [Best Shopify returns apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-returns-apps-2027/): Returns portals, price per return, and a lighter option.
+- [Best Shopify daily order limit apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-order-limit-apps-2027/): Capping orders by sale day or by delivery day.
+- [Best Shopify Plus checkout customizer apps, 2027](https://smartcheckoutwidgets.com/blog/best-shopify-plus-checkout-customizer-apps-2027/): Seven apps, with what a Plus store pays for each.
+- [Shopify checkout apps that work with AI assistants](https://smartcheckoutwidgets.com/blog/shopify-checkout-apps-sidekick-ai-2027/): Six apps you can question from Sidekick, Claude or ChatGPT.
+- [OrderEditing.com vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-orderediting/): Add-ons and integrations against one flat price for any order volume.
+- [Revize vs Smart Checkout Widgets: order editing compared](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-revize/): Half the price for edits alone, or $99 for the whole checkout.
+- [AE Order Editing vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-account-editor/): Returns, exchanges and add-ons against a flat $99.
+- [HidePay vs Smart Checkout Widgets: hide payment methods](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-hidepay/): Express buttons and a low price, or rules for payments and shipping together.
+- [HideShip vs Smart Checkout Widgets: shipping rules](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-hideship/): Creating rates against scheduling, show-only rules and payments in one app.
+- [Zapiet vs Smart Checkout Widgets: delivery dates](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-zapiet/): Many branches and POS, or one calendar at a third of the price.
+- [Pickeasy vs Smart Checkout Widgets: delivery dates](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-pickeasy/): The lower price, or capacity by units with the rest of the checkout.
+- [BOGOS vs Smart Checkout Widgets: free gifts compared](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-bogos/): Every offer type, or simple gift tiers with no fee per order.
+- [EasyGift vs Smart Checkout Widgets: automatic gifts](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-easygift/): BOGO and popups, or gift tiers with a progress bar included.
+- [Aftersell vs Smart Checkout Widgets: upsells compared](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-aftersell/): One-click offers and testing, or upsell rules with the rest of the checkout.
+- [Upsell.com (ReConvert) vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-upsell-com/): AI funnels and bundles, or your own rules at a flat price.
+- [Fairing vs Smart Checkout Widgets: survey apps compared](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-fairing/): Deep attribution, or one good question for a third of the price.
+- [Zigpoll vs Smart Checkout Widgets: Shopify surveys](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-zigpoll/): Surveys everywhere, or one question with no response limit.
+- [Hextom Free Shipping Bar vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-hextom-free-shipping-bar/): A bar on every page, or progress in the cart and checkout.
+- [Smile.io vs Smart Checkout Widgets: VIP tiers](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-smile/): Points and rewards, or simple VIP tiers from $29.
+- [Shopify Checkout Blocks vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-shopify-checkout-blocks/): What is free from Shopify, and what needs another app.
+- [Blockify Checkout vs Smart Checkout Widgets](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-blockify/): Blocking bad orders, or rules with gifts and delivery dates.
+
+(End of single-feature comparisons.)
 ## App comparisons for 2027 (checked November 25, 2026)
 
 - [Best Shopify delivery date apps for 2027](https://smartcheckoutwidgets.com/blog/best-shopify-delivery-date-apps-2027/): Six apps compared on price, time slots, order limits and pickup locations.

@@ -21,6 +21,8 @@ GROUPS = [('rules', 'Payment, shipping and delivery', 'Decide which methods each
  ('run', 'Run your checkout', 'Brand it, measure it and ask it questions.')]
 # Reading order on the index; pages inside a group keep the order they were written in.
 BY = {p['slug']: p for p in PAGES}
+_c = Path(__file__).with_name('comparisons.json')
+COMPARE = json.loads(_c.read_text()) if _c.exists() else {}   # written by scripts/comparisons/run.py
 J = ['Product page', 'Cart', 'Checkout', 'Thank you', 'Order status', 'Account']
 home = (ROOT / 'index.html').read_text()
 NAV = re.search(r'  <a class="skip-link".*?</nav>\n', home, re.S)[0].replace('href="/#features">Features', 'href="/features/">Features')
@@ -116,7 +118,7 @@ def build(p):
     what_h = 'What are' if p['name'].endswith('s') and s not in ('results', 'reorder-items', 'vip-status') else 'What is'
     nm = p['name'] if s in ('vip-status', 'results', 'ai-assistants') else p['name'].lower()
     what_h = {'order-help': 'What is the Get help button?', 'reorder-items': 'What does Reorder items do?', 'results': 'What is the Results page?', 'ai-assistants': 'How do AI assistants work with checkout?', 'return-window': 'What is the Return window block?', 'discount-code': 'What is the Discount code block?', 'accordion': 'What is the accordion FAQ?', 'progress-bar': 'What is a cart progress bar?', 'custom-banner': 'What is a custom banner?', 'consent-check': 'What is a consent check?', 'post-purchase-survey': 'What is a post-purchase survey?'}.get(s, f'{what_h} {nm}?')
-    links = f'<a href="/docs/#{p["docs"]}">Documentation</a>' + ''.join(f'<a href="/blog/{b}/">{t}</a>' for b, t in p['blog'])
+    links = f'<a href="/docs/#{p["docs"]}">Documentation</a>' + ''.join(f'<a href="/blog/{b}/">{t}</a>' for b, t in p['blog']) + ''.join(f'<a href="{u}">{t}</a>' for u, t in COMPARE.get(s, []))
     out = head(p['title'], p['desc'], path, og, plain(p['h1']) + ' Smart Checkout Widgets', graph, f'/features/{s}.md') + NAV + f'''
   <main id="main-content">
     <section class="lp-hero"><div class="container">
