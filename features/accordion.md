@@ -1,6 +1,6 @@
 # FAQ Accordion for Shopify Checkout and Thank You Page
 
-> The Accordion widget adds collapsible questions and answers to Shopify checkout, Thank you, Order status and account pages. Shoppers tap a question to open it, so long policies take one line until someone needs them.
+> The Accordion widget adds collapsible questions and answers to the Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus. Shoppers tap a question to open it, so long policies take one line until someone needs them.
 
 - Page: https://smartcheckoutwidgets.com/features/accordion/
 - Shows on: Checkout, Thank you, Order status, Account

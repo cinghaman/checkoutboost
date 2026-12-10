@@ -28,8 +28,8 @@ Answer doubts where they come up, in checkout and after it.
 - [Trust badges](https://smartcheckoutwidgets.com/features/trust-badges/): Add trust badges with your own icons and text to Shopify checkout (Plus) and the Thank you and Order status pages (Basic and up).
 - [Payment icons](https://smartcheckoutwidgets.com/features/payment-icons/): Show the card and wallet logos you accept in Shopify checkout (Plus) and on the Thank you and Order status pages. Pick from a ready-made list.
 - [Custom banner](https://smartcheckoutwidgets.com/features/custom-banner/): Add an image banner with text and a link to Shopify checkout or the Thank you page, and schedule when it shows. Basic and up, Plus for checkout.
-- [Custom content](https://smartcheckoutwidgets.com/features/custom-content/): Add your own text, images and links to Shopify checkout, Thank you, Order status and account pages, with dates. Shopify Basic and up.
-- [Accordion FAQ](https://smartcheckoutwidgets.com/features/accordion/): Add a collapsible FAQ to Shopify checkout and the Thank you and Order status pages. Answer shipping and returns questions without clutter.
+- [Custom content](https://smartcheckoutwidgets.com/features/custom-content/): Add your own text, images and links to Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus.
+- [Accordion FAQ](https://smartcheckoutwidgets.com/features/accordion/): Add a collapsible FAQ to the Shopify Thank you and Order status pages on Basic and up, and to checkout on Plus. Answers without clutter.
 
 ## Ask and collect
 

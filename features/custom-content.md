@@ -1,6 +1,6 @@
 # Custom Content Blocks for Shopify Checkout Pages
 
-> Custom content is a free-form block for Shopify checkout, Thank you, Order status and account pages. You combine your own text, images and links, and can set the dates it shows. It suits messages where a banner is too rigid.
+> Custom content is a free-form block for Shopify Thank you, Order status and account pages on Basic and up, and for checkout on Plus. You combine your own text, images and links, and can set the dates it shows. It suits messages where a banner is too rigid.
 
 - Page: https://smartcheckoutwidgets.com/features/custom-content/
 - Shows on: Checkout, Thank you, Order status, Account

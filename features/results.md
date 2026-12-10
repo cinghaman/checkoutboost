@@ -21,7 +21,7 @@
 
 - **Totals:** Orders, revenue and average order value.
 - **Gifts:** Orders with a gift, how many you gave and their value.
-- **Upsells:** Orders, items and revenue from the checkout Upsell block.
+- **Upsells:** Orders, items and revenue from upsells in the cart and checkout.
 - **Survey:** Each answer’s share of orders and revenue.
 
 ## When to use it
@@ -39,14 +39,14 @@
 ## Good to know
 
 - Orders with gifts are often larger anyway, so the comparison is a clue, not proof.
-- Upsell figures count items added with the checkout block.
+- Upsell figures count items added with the app’s Add buttons, in the cart or in checkout on Plus.
 - It counts from the first order after you install.
 
 ## Questions
 
-### How do I measure checkout upsells on Shopify?
+### How do I measure upsells on Shopify?
 
-Open Results. It shows orders, items and revenue from the checkout Upsell block.
+Open Results. It shows orders, items and revenue from upsells added in the cart, or in checkout on Plus.
 
 ### Is it an extra cost?
 

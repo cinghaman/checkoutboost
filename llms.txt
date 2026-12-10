@@ -33,8 +33,8 @@ Last reviewed: 2026-12-01.
 - [Trust badges](https://smartcheckoutwidgets.com/features/trust-badges/): Add trust badges with your own icons and text to Shopify checkout (Plus) and the Thank you and Order status pages (Basic and up).
 - [Payment icons](https://smartcheckoutwidgets.com/features/payment-icons/): Show the card and wallet logos you accept in Shopify checkout (Plus) and on the Thank you and Order status pages. Pick from a ready-made list.
 - [Custom banner](https://smartcheckoutwidgets.com/features/custom-banner/): Add an image banner with text and a link to Shopify checkout or the Thank you page, and schedule when it shows. Basic and up, Plus for checkout.
-- [Custom content](https://smartcheckoutwidgets.com/features/custom-content/): Add your own text, images and links to Shopify checkout, Thank you, Order status and account pages, with dates. Shopify Basic and up.
-- [Accordion FAQ](https://smartcheckoutwidgets.com/features/accordion/): Add a collapsible FAQ to Shopify checkout and the Thank you and Order status pages. Answer shipping and returns questions without clutter.
+- [Custom content](https://smartcheckoutwidgets.com/features/custom-content/): Add your own text, images and links to Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus.
+- [Accordion FAQ](https://smartcheckoutwidgets.com/features/accordion/): Add a collapsible FAQ to the Shopify Thank you and Order status pages on Basic and up, and to checkout on Plus. Answers without clutter.
 - [Consent check](https://smartcheckoutwidgets.com/features/consent-check/): Add a required checkbox to Shopify Plus checkout for terms, age confirmation or custom-made orders, with a link and your own error message.
 - [Custom fields](https://smartcheckoutwidgets.com/features/custom-fields/): Add text fields, notes and other inputs to Shopify Plus checkout. Answers are saved on the order. Show them by product or cart value.
 - [Line item fields](https://smartcheckoutwidgets.com/features/line-item-fields/): Add engraving, gift note or personalization fields to individual products in Shopify Plus checkout. Choose which products, tags or collections.
@@ -60,12 +60,12 @@ Last reviewed: 2026-12-01.
 
 - Automatic free gifts added to the cart when it reaches a spend or item minimum, on Shopify Basic and up: switch on the Smart Gifts in the cart theme app embed. Taken out again if the cart drops below the minimum. Tiers that share a gift give it once.
 - Customer-choice gift selection and gifts unlocked by a discount code, in checkout on Shopify Plus.
-- Checkout upsells and BOGO or automatic discount campaigns.
-- Rule-based checkout upsells (cart has X, offer Y) with per-offer discounts and CSV import.
+- Upsells and threshold gifts, in the cart on Shopify Basic and up and inside checkout on Shopify Plus.
+- Rule-based upsells (cart has X, offer Y), in the cart and on product pages on Shopify Basic and up and in checkout on Shopify Plus, with per-offer discounts and CSV import.
 - The Progress bar and Upsell widgets on the online store, on Shopify Basic and up: in the cart drawer and cart page (theme app embed), as app blocks on product pages (list, grid or slider layout), and in a popup after add to cart or on exit intent. Same widgets and rule discounts as checkout, no new setup.
 - For theme developers: cart-page gift lookups through the app proxy, for gift codes (GET /apps/scw/gift?code=) and for automatic gifts (POST /apps/scw/gift with the cart).
 - A private connector URL for AI assistants, with view-only and view-and-edit access.
-- Trust badges, banners, accordions, custom fields, and payment icons.
+- Trust badges, banners, accordions and payment icons on the Thank you and Order status pages (Shopify Basic and up) and in checkout (Shopify Plus). Custom fields in checkout (Shopify Plus).
 - Payment method rules (hide, rename, reorder) with cart, customer, product, address and date conditions, on Shopify Basic and up.
 - Shipping method rules with the same actions and conditions, scoped to shipping rates, local delivery, carrier pickup points, local pickup locations or retail. A show-only rule keeps just the rates you name for matching buyers.
 - Postcode conditions with numeric ranges (2000-2999, 0800 to 0899) for shipping and payment rules.
@@ -158,16 +158,16 @@ Thought Bulb, which builds Smart Checkout Widgets, also makes Cart Rocket, TB Bu
 - [Let customers edit their own Shopify orders](https://smartcheckoutwidgets.com/blog/shopify-customer-order-editing/): Shopify has no self-serve order editing. How customers can change the address, swap a size, lower a quantity or cancel from the Thank you and Order status pages, on Shopify Basic and up.
 - [Shopify is removing the Checkout Blocks branding editor on December 31, 2026: what to do](https://smartcheckoutwidgets.com/blog/shopify-checkout-blocks-branding-editor-removal/): The Checkout Blocks branding editor goes away on December 31, 2026. What it controlled, who is affected, your three options, and a migration checklist to finish before Black Friday.
 - [Smart Checkout Widgets vs Checkout Plus (2026): features, pricing and Shopify Plus requirements](https://smartcheckoutwidgets.com/compare/smart-checkout-widgets-vs-checkout-plus/): An honest comparison of Smart Checkout Widgets and Checkout Plus: every feature side by side, what each costs at your order volume, and when to choose each.
-- [Free shipping progress bar in Shopify checkout: setup, thresholds and what to pair it with](https://smartcheckoutwidgets.com/blog/free-shipping-progress-bar-shopify-checkout/): A progress bar turns a shipping threshold into a goal the buyer can see. How to set one up in checkout, pick the threshold, and pair it with a gift.
+- [Free shipping progress bar in Shopify checkout: setup, thresholds and what to pair it with](https://smartcheckoutwidgets.com/blog/free-shipping-progress-bar-shopify-checkout/): A progress bar turns a shipping threshold into a goal the buyer can see. How to set one up in the cart (Shopify Basic and up) or in checkout (Shopify Plus), pick the threshold, and pair it with a gift.
 
 ## Evergreen implementation guides
 
-- [Automatic gifts in Shopify checkout](https://smartcheckoutwidgets.com/blog/automatic-shopify-checkout-gifts/): How to plan and launch automatic gift campaigns.
-- [Customer-choice free gifts](https://smartcheckoutwidgets.com/blog/customer-choice-free-gift-shopify-checkout/): Why selectable rewards can outperform fixed gift offers.
-- [Checkout gift strategy for higher AOV](https://smartcheckoutwidgets.com/blog/shopify-checkout-gift-strategy-aov/): How gifts, upsells, and trust signals work together.
-- [Shopify checkout upsells](https://smartcheckoutwidgets.com/blog/shopify-checkout-upsells/): How to add relevant upsells without disrupting checkout.
+- [Automatic free gifts in Shopify](https://smartcheckoutwidgets.com/blog/automatic-shopify-checkout-gifts/): Automatic gifts in the cart on every Shopify plan from Basic up, and in checkout on Shopify Plus.
+- [Customer-choice free gifts](https://smartcheckoutwidgets.com/blog/customer-choice-free-gift-shopify-checkout/): Why selectable rewards can outperform fixed gift offers. Needs Shopify Plus.
+- [Checkout gift strategy for higher AOV](https://smartcheckoutwidgets.com/blog/shopify-checkout-gift-strategy-aov/): How gifts, upsells, and trust signals work together, and what each Shopify plan allows.
+- [Shopify checkout upsells](https://smartcheckoutwidgets.com/blog/shopify-checkout-upsells/): How to add relevant upsells in checkout on Shopify Plus, or in the cart on Basic and up.
 - [BOGO and automatic discounts](https://smartcheckoutwidgets.com/blog/shopify-checkout-bogo-automatic-discounts/): Guidance for BOGO and discount-led checkout campaigns.
-- [Trust badges and payment customization](https://smartcheckoutwidgets.com/blog/shopify-checkout-trust-badges-payment/): Trust messaging and payment presentation guidance.
+- [Trust badges and payment customization](https://smartcheckoutwidgets.com/blog/shopify-checkout-trust-badges-payment/): Payment method rules on Shopify Basic and up, and trust messaging in checkout on Shopify Plus.
 - [Shopify Plus checkout extensibility guide](https://smartcheckoutwidgets.com/blog/shopify-plus-checkout-extensibility-guide/): Checkout extensibility concepts for merchandising teams.
 - [Thank You and Order Status widgets](https://smartcheckoutwidgets.com/blog/shopify-thank-you-order-status-widgets/): Post-purchase content guidance for Shopify stores.
 - [All checkout merchandising guides](https://smartcheckoutwidgets.com/blog/): Complete article index.
