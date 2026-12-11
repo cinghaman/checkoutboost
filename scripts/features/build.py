@@ -113,7 +113,7 @@ def build(p):
       crumbs(('Home', '/'), ('Features', '/features/'), (p['name'], path)),
       {"@type": "HowTo", "name": f"How to set up {p['name'].lower()} on Shopify", "step": [{"@type": "HowToStep", "position": i + 1, "text": x} for i, x in enumerate(p['steps'])]},
       {"@type": "FAQPage", "@id": SITE + path + "#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in fq]}]
-    where = ', '.join(p['on']) if p['on'] else ('Inside the app' if s == 'results' else 'Shopify admin and your AI assistant')
+    where = p.get('where') or ', '.join(p['on']) if p['on'] else ('Inside the app' if s == 'results' else 'Shopify admin and your AI assistant')
     journey = '' if not p['on'] else '<ol class="lp-journey" aria-label="Where it shows in the buying journey">' + ''.join(f'<li{" class=is-here" if x in p["on"] else ""}>{x}{"<span class=visually-hidden> (here)</span>" if x in p["on"] else ""}</li>' for x in J) + '</ol>'
     what_h = 'What are' if p['name'].endswith('s') and s not in ('results', 'reorder-items', 'vip-status') else 'What is'
     nm = p['name'] if s in ('vip-status', 'results', 'ai-assistants') else p['name'].lower()

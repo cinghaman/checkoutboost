@@ -3,7 +3,7 @@
 > Get help adds a button to each order in Shopify customer accounts. It shows your answers for that order’s stage, such as not shipped or delivered, then lets the customer pick a topic and write to you. The message lands on the order, tagged so you can find it.
 
 - Page: https://smartcheckoutwidgets.com/features/order-help/
-- Shows on: Order status, Account
+- Shows on: The menu on each order, on the Orders and Order status pages
 - Shopify plan: Shopify Basic and up, with new customer accounts
 - App plan: Growth, Advanced and Pro
 - Setup: Five minutes
@@ -21,7 +21,7 @@
 
 - **Stage-aware answers:** For every order, or only those not shipped, shipped or delivered.
 - **Your topics:** Customers pick one, so messages arrive sorted.
-- **In Shopify:** Added to the order note, tagged, and listed in the app.
+- **In Shopify:** Added to the order note, tagged, and listed in the app. A Shopify Flow trigger can alert your team.
 - **Edits first:** If order editing is open, Get help points there before anything else.
 
 ## When to use it
@@ -33,12 +33,14 @@
 ## Set it up
 
 1. Create a Get help block with your answers and topics.
-2. In Shopify’s checkout editor, open Order status and add Get help with an order.
-3. Save. The button shows on each order.
+2. In Shopify’s checkout editor, open Order status and add Get help with an order. It lands under Order actions.
+3. Save. The button shows next to Buy again on each order, on the Order status and Orders pages.
+4. To get an alert, use the trigger Customer asked for help in Shopify Flow to email your team.
 
 ## Good to know
 
 - Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.
+- Only the signed-in customer who placed the order sees it, so gift recipients and guests do not.
 - Messages go to the order note, so you reply by email as usual.
 - Each order takes up to five messages a day.
 
@@ -51,6 +53,14 @@ Yes. The Get help button shows your answers, then sends a message that is saved 
 ### Where do messages appear?
 
 On the order note with the tag scw-help, and on the Customer accounts page in the app.
+
+### Do I get an alert when a customer writes?
+
+Yes, through Shopify Flow. Start a workflow with the trigger Customer asked for help, and have it send an email or a Slack message with the order, topic and message.
+
+### Can guests and gift recipients use it?
+
+No. Customers need to be signed in to the account that placed the order.
 
 ### Does it replace a help desk?
 

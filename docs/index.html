@@ -1208,8 +1208,8 @@
             <tr><td>Discount code</td><td>A code to copy, with a button that applies it and opens the store, or copies a link to share</td><td>Profile, Orders, Order status, announcement bar</td></tr>
             <tr><td>Profile fields</td><td>Your own questions: text, a date or a choice</td><td>Profile</td></tr>
             <tr><td>Return window</td><td>Days left to return, counted from delivery (or shipping when no delivery was reported), and final-sale items by product tag. When an order ships in several packages, it waits for the last one. <a href="#account-return-window">Details</a></td><td>Order status</td></tr>
-            <tr><td>Get help with an order</td><td>A button on each order: your answers for the order's stage, then a topic and message</td><td>Order menu</td></tr>
-            <tr><td>Reorder items</td><td>A button on each order: pick items and quantities, then go to checkout</td><td>Order menu</td></tr>
+            <tr><td>Get help with an order</td><td>A button on each order: your answers for the order's stage, then a topic and message</td><td>Order menu, on Orders and Order status</td></tr>
+            <tr><td>Reorder items</td><td>A button on each order: pick items and quantities, then go to checkout</td><td>Order menu, on Orders and Order status</td></tr>
           </tbody>
         </table>
       </div>
@@ -1254,7 +1254,8 @@
         These two go in the menu on each order, next to Shopify's own Buy again. Add them on the
         Order status page in the editor: <strong>Add block</strong>, then <em>Get help with an
         order</em> and <em>Reorder items</em>. They land under <strong>Order actions</strong> and
-        also show on the Orders page.
+        also show on the Orders page. Only the signed-in customer who placed the order sees them,
+        so gift recipients and guests do not.
       </p>
       <p>
         <strong>Get help</strong> shows your answers first. Each answer is for every order, or only
@@ -1264,6 +1265,12 @@
         the Customer accounts page. Each order takes up to five messages a day. When
         <a href="#order-editing">order editing</a> is on and the order can still be changed, Get
         help links to it first.
+      </p>
+      <p id="account-help-alerts">
+        To hear about each message, use <strong>Shopify Flow</strong>: start a workflow with the
+        trigger <strong>Customer asked for help</strong> and have it send your team an email or a
+        Slack message. It carries the order, the topic and what the customer wrote, so treat that
+        text as private.
       </p>
       <p>
         <strong>Reorder items</strong> lists the order's products that are still for sale, with a

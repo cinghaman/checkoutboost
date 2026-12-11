@@ -3,7 +3,7 @@
 > Reorder items adds a button to each order in Shopify customer accounts. Customers pick which products to buy again, change quantities and go straight to checkout. Shopify’s own Buy again adds the whole order, while this lets them choose.
 
 - Page: https://smartcheckoutwidgets.com/features/reorder-items/
-- Shows on: Order status, Account
+- Shows on: The menu on each order, on the Orders and Order status pages
 - Shopify plan: Shopify Basic and up, with new customer accounts
 - App plan: Growth, Advanced and Pro
 - Setup: Three minutes
@@ -33,8 +33,8 @@
 ## Set it up
 
 1. Create a Reorder items block.
-2. In Shopify’s checkout editor, open Order status and add Reorder items.
-3. Save. The button shows on each order.
+2. In Shopify’s checkout editor, open Order status and add Reorder items. It lands under Order actions.
+3. Save. The button shows next to Buy again on each order, on the Order status and Orders pages.
 
 ## Good to know
 
