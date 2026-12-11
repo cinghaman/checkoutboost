@@ -39,7 +39,7 @@
 ## Good to know
 
 - Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.
-- On the Starter plan you can set blocks up, and they start showing when you upgrade.
+- Account blocks need the Growth plan or higher. They are not part of the free Starter plan.
 
 ## Questions
 
