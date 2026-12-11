@@ -1,14 +1,14 @@
 # Pricing — Smart Checkout Widgets
 
-Source: the app's billing configuration and https://smartcheckoutwidgets.com/#pricing. Last reviewed 2026-12-10, against the app's billing configuration.
+Source: the app's billing configuration and https://smartcheckoutwidgets.com/#pricing. Last reviewed 2026-12-11, against the app's billing configuration.
 
-Every plan includes 13 widget types and every shipping and payment method rule, with split shipments handled. Growth and up add a delivery date calendar with daily capacity limits, customer account blocks and gifts limited to selected customers. Pro adds the stock urgency widget, customer order editing and checkout branding. Growth, Advanced and Pro include a 7-day free trial, one per store. Yearly billing is 20% cheaper than monthly.
+Every plan includes 12 widget types and every shipping and payment method rule, with split shipments handled. Growth and up add a delivery date calendar with daily capacity limits, customer account blocks and gifts limited to selected customers. Pro adds customer order editing, Thank you page offers, the stock urgency widget and checkout branding. Growth, Advanced and Pro include a 7-day free trial, one per store. Yearly billing is 20% cheaper than monthly.
 
 ## Starter
 
 - **Price:** Free. No subscription is created.
 - **Order limit:** Up to 100 orders per month
-- **Includes:** 13 widgets, all rule types, the post-purchase survey with one-use reward codes, Sidekick answers and the AI assistant connection
+- **Includes:** 12 widgets, all rule types, the post-purchase survey with one-use reward codes, Sidekick answers and the AI assistant connection
 
 ## Growth
 
@@ -29,7 +29,7 @@ Every plan includes 13 widget types and every shipping and payment method rule, 
 - **Price:** $99 USD / month, or $950.40 USD / year
 - **Order limit:** Unlimited
 - **Trial:** 7-day free trial
-- **Includes:** Everything in Advanced, including delivery dates and delivery capacity, plus self-serve order editing (works on every Shopify plan except Shopify Starter), low-stock badges in checkout (Shopify Plus stores) and checkout branding (Shopify Plus stores)
+- **Includes:** Everything in Advanced, including delivery dates and delivery capacity, plus self-serve order editing and Thank you page offers (both work on every Shopify plan except Shopify Starter), low-stock badges in checkout (Shopify Plus stores) and checkout branding (Shopify Plus stores)
 
 ## Order limits
 
