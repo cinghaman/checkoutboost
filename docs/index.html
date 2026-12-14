@@ -91,6 +91,30 @@
     },
     {
       "@type": "Question",
+      "name": "How do upsells work without Shopify Plus?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Shopify Basic, Shopify and Advanced, the offer shows on your online store: in the cart drawer, on the cart page, on product pages and in a popup after add to cart. When a shopper adds an offered product there, the rule's discount is applied at checkout by the automatic discount \"Upsell offers (Smart Checkout Widgets)\", so leave it active. Only an Upsell placed on the checkout page itself needs Plus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the \"Upsell offer\" text at checkout?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on every plan and without code. It is the label of the upsell discount, and it comes from the rule's Headline. When the headline is empty, the label is \"Upsell offer\". The same goes for other text the app adds to checkout, such as gift messages and the names your shipping and payment rules give: you set it in the app, whatever your Shopify plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is \"Starter\" or \"Advanced\" my Shopify plan or the app's plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both lists use these names. Your Shopify plan (Starter, Basic, Shopify, Advanced or Plus) decides which pages the app can use, and the app's plan (Starter, Growth, Advanced or Pro) decides features and monthly orders. Our Starter is free and works on Shopify Basic and up; Shopify's own Starter plan can't run the app."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does it work with checkout.liquid?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -1481,6 +1505,14 @@
         <a href="#delivery-dates">delivery date calendar</a>. Pro adds order editing and Thank you page offers
         on Shopify Basic and up, and the stock urgency widget and checkout branding on Shopify Plus.
       </p>
+      <p>
+        These are the app's plans. Your Shopify plan (Starter, Basic, Shopify, Advanced or Plus)
+        is separate, and it decides which pages the app can use: see
+        the <a href="#overview">Overview</a> table. Starter and Advanced are names on both
+        lists. Our Starter is free and works on Shopify Basic and up, while Shopify's own Starter
+        plan can't run the app. Some features need both, such as stock urgency, which needs our
+        Pro plan and Shopify Plus.
+      </p>
 
       <div class="docs-table-wrap">
         <table class="docs-table">
@@ -1525,6 +1557,15 @@
         <li>Check your order volume against your plan. See <a href="#plans">Plans and order limits</a>.</li>
       </ol>
 
+      <h3 id="upsell-not-showing">An upsell is not showing, or its discount is missing</h3>
+      <ol>
+        <li>If the store is not on Plus, look for the offer on the online store, not in checkout. Check the <strong>Cart progress and upsells</strong> or <strong>Upsell popup</strong> app embed is on, or the Upsell block is placed, in <strong>Online Store &gt; Themes &gt; Customize</strong>. See <a href="#online-store">Progress bar and upsells on your store</a>.</li>
+        <li>Check the Upsell widget is enabled and its conditions or rules match the cart. The cart tester shows which rules match.</li>
+        <li>Check the automatic discount "Upsell offers (Smart Checkout Widgets)" is active in <strong>Discounts</strong>.</li>
+        <li>Check for an order discount that doesn't combine with product discounts. Shopify can drop the upsell discount for it.</li>
+        <li>The discount only applies to products added with one of the app's Add buttons, and only while the cart still meets the rule.</li>
+      </ol>
+
       <h3 id="rule-not-firing">A shipping or payment rule is not doing anything</h3>
       <ol>
         <li>Check the <strong>Apply to</strong> scope. A rule scoped to pickup locations never matches a shipping rate, however the name is spelled.</li>
@@ -1566,6 +1607,32 @@
         Yes. Customer account blocks work on Shopify Basic and up with the new customer accounts.
         They are part of the Growth, Advanced and Pro app plans. See
         <a href="#customer-accounts">Customer accounts</a>.
+      </p>
+
+      <h3>How do upsells work without Shopify Plus?</h3>
+      <p>
+        On Shopify Basic, Shopify and Advanced, the offer shows on your online store: in the
+        cart drawer, on the cart page, on product pages and in a popup after add to cart. When a
+        shopper adds an offered product there, the rule's discount is applied at checkout by the
+        automatic discount "Upsell offers (Smart Checkout Widgets)", so leave it active. Only an
+        Upsell placed on the checkout page itself needs Plus. See
+        <a href="#online-store">Progress bar and upsells on your store</a>.
+      </p>
+
+      <h3>Can I change the "Upsell offer" text at checkout?</h3>
+      <p>
+        Yes, on every plan and without code. It is the label of the upsell discount, and it comes
+        from the rule's <strong>Headline</strong>. When the headline is empty, the label is
+        "Upsell offer". See <a href="#upsell-rules">Upsell rules</a>. The same goes for
+        other text the app adds to checkout, such as gift messages and the names your shipping and
+        payment rules give: you set it in the app, whatever your Shopify plan.
+      </p>
+
+      <h3>Is "Starter" or "Advanced" my Shopify plan or the app's plan?</h3>
+      <p>
+        Both lists use these names. Your Shopify plan decides which pages the app can use, and the
+        app's plan decides features and monthly orders. See
+        <a href="#plans">Plans and order limits</a>.
       </p>
 
       <h3>Does it work with checkout.liquid?</h3>
