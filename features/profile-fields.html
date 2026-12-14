@@ -74,11 +74,11 @@
    "operatingSystem": "Shopify",
    "url": "https://smartcheckoutwidgets.com/",
    "image": "https://smartcheckoutwidgets.com/images/features/profile-fields.webp",
-   "description": "Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month. No email is sent.",
+   "description": "Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month, and start a Shopify Flow workflow when that month begins.",
    "featureList": [
     "Three answer types: Text, a date, or a pick from your list.",
     "Saved in Shopify: Optionally to a Profile answers field on the customer, as JSON. Segments and email tools can’t read the birthday from it directly.",
-    "Birthday offers: Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. No email is sent. Guest-checkout stores collect nothing.",
+    "Birthday offers: Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. The app sends no email itself, but a Shopify Flow trigger fires when the month starts. Guest-checkout stores collect nothing.",
     "Private: Answers are deleted when Shopify asks to erase a customer’s data."
    ],
    "publisher": {
@@ -152,7 +152,7 @@
      "name": "Does it send a birthday email?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Customers see the offer when they visit their account that month. For an email, copy the birthday into your email tool’s own birthday field."
+      "text": "Not by itself. Customers see the offer when they visit their account that month. For an email, start a Shopify Flow workflow with the trigger “Customer’s birthday month started”. It fires once a year for each customer."
      }
     },
     {
@@ -242,13 +242,13 @@
     </div></section>
 
     <section class="lp-sec lp-answer"><div class="container lp-answer__grid">
-      <div><h2 class="lp-h2">What are profile fields?</h2><p>Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month. No email is sent.</p></div>
+      <div><h2 class="lp-h2">What are profile fields?</h2><p>Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month, and start a Shopify Flow workflow when that month begins.</p></div>
       <dl class="lp-facts"><div><dt>Shows on</dt><dd>Account</dd></div><div><dt>Shopify plan</dt><dd>Shopify Basic and up, with new customer accounts</dd></div><div><dt>App plan</dt><dd>Growth, Advanced and Pro</dd></div><div><dt>Setup</dt><dd>Five minutes</dd></div></dl>
     </div></section>
 
     <section class="lp-sec"><div class="container">
       <h2 class="lp-h2">What you can do with it</h2>
-      <ul class="lp-can"><li><h3>Three answer types</h3><p>Text, a date, or a pick from your list.</p></li><li><h3>Saved in Shopify</h3><p>Optionally to a Profile answers field on the customer, as JSON. Segments and email tools can’t read the birthday from it directly.</p></li><li><h3>Birthday offers</h3><p>Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. No email is sent. Guest-checkout stores collect nothing.</p></li><li><h3>Private</h3><p>Answers are deleted when Shopify asks to erase a customer’s data.</p></li></ul>
+      <ul class="lp-can"><li><h3>Three answer types</h3><p>Text, a date, or a pick from your list.</p></li><li><h3>Saved in Shopify</h3><p>Optionally to a Profile answers field on the customer, as JSON. Segments and email tools can’t read the birthday from it directly.</p></li><li><h3>Birthday offers</h3><p>Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. The app sends no email itself, but a Shopify Flow trigger fires when the month starts. Guest-checkout stores collect nothing.</p></li><li><h3>Private</h3><p>Answers are deleted when Shopify asks to erase a customer’s data.</p></li></ul>
     </div></section>
 
     <section class="lp-sec" style="padding-top:0"><div class="container">
@@ -258,12 +258,12 @@
 
     <section class="lp-sec lp-answer"><div class="container lp-two">
       <div><h2 class="lp-h2">How to set it up</h2><ol class="lp-steps"><li><span>Create a Profile fields block and write your questions.</span></li><li><span>In Shopify’s checkout editor, open the page and add Account blocks.</span></li><li><span>Save, then sign in to your store to check it.</span></li></ol></div>
-      <div><h2 class="lp-h2">Good to know</h2><ul class="lp-know"><li>Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.</li><li>Only signed-in customers see the questions. If most of your customers check out as guests, few answers will come in.</li><li>Birthday offers show on the account pages. The app sends no email and starts no Flow when a birthday month begins.</li><li>Keep each question’s key the same once people have answered.</li><li>Ask only for what you will use.</li></ul><p class="lp-links"><a href="/docs/#account-profile-fields">Documentation</a><a href="/blog/customize-shopify-customer-account-pages/">Customer accounts guide</a><a href="/blog/best-shopify-customer-account-apps-2027/">Best Shopify customer account apps for 2027</a></p></div>
+      <div><h2 class="lp-h2">Good to know</h2><ul class="lp-know"><li>Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.</li><li>Only signed-in customers see the questions. If most of your customers check out as guests, few answers will come in.</li><li>The app sends no email itself. To send one, use the “Customer’s birthday month started” trigger in Shopify Flow.</li><li>Keep each question’s key the same once people have answered.</li><li>Ask only for what you will use.</li></ul><p class="lp-links"><a href="/docs/#account-profile-fields">Documentation</a><a href="/blog/customize-shopify-customer-account-pages/">Customer accounts guide</a><a href="/blog/best-shopify-customer-account-apps-2027/">Best Shopify customer account apps for 2027</a></p></div>
     </div></section>
 
     <section class="lp-sec lp-faq" id="faq"><div class="container">
       <h2 class="lp-h2">Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>Can I collect customer birthdays on Shopify?</summary><p>Yes, from signed-in customers. Add a date question with the key “birthday” and use it to show a block, such as a discount code, on their account pages during their birthday month.</p></details><details class="faq-item"><summary>Does it send a birthday email?</summary><p>No. Customers see the offer when they visit their account that month. For an email, copy the birthday into your email tool’s own birthday field.</p></details><details class="faq-item"><summary>Where are the answers saved?</summary><p>In the app’s Customer accounts page and, with your permission, in one JSON field called Profile answers on the customer in Shopify admin. Shopify segments, Shopify Email and Klaviyo can’t filter on a birthday inside it.</p></details><details class="faq-item"><summary>Do customers have to answer?</summary><p>No. Questions sit on the profile page and never block an order.</p></details><details class="faq-item"><summary>Do I need Shopify Plus for profile fields?</summary><p>No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.</p></details><details class="faq-item"><summary>What does it cost?</summary><p>It is included from the Growth plan at $29 a month, for up to 1,000 orders, with a 7-day free trial.</p></details></div>
+      <div class="faq-list"><details class="faq-item"><summary>Can I collect customer birthdays on Shopify?</summary><p>Yes, from signed-in customers. Add a date question with the key “birthday” and use it to show a block, such as a discount code, on their account pages during their birthday month.</p></details><details class="faq-item"><summary>Does it send a birthday email?</summary><p>Not by itself. Customers see the offer when they visit their account that month. For an email, start a Shopify Flow workflow with the trigger “Customer’s birthday month started”. It fires once a year for each customer.</p></details><details class="faq-item"><summary>Where are the answers saved?</summary><p>In the app’s Customer accounts page and, with your permission, in one JSON field called Profile answers on the customer in Shopify admin. Shopify segments, Shopify Email and Klaviyo can’t filter on a birthday inside it.</p></details><details class="faq-item"><summary>Do customers have to answer?</summary><p>No. Questions sit on the profile page and never block an order.</p></details><details class="faq-item"><summary>Do I need Shopify Plus for profile fields?</summary><p>No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.</p></details><details class="faq-item"><summary>What does it cost?</summary><p>It is included from the Growth plan at $29 a month, for up to 1,000 orders, with a 7-day free trial.</p></details></div>
     </div></section>
 
     <section class="lp-sec" style="padding-top:0"><div class="container">

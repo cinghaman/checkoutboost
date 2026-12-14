@@ -1348,10 +1348,18 @@
         Add a date question with the key <code>birthday</code>, then give another account block,
         such as a <a href="#customer-accounts">Discount code</a> block, the audience rule
         <em>Birthday is this month</em>. When a signed-in customer opens their account during
-        their birthday month, that block shows. Nothing else happens: the app sends no email, no
-        text and no Shopify Flow trigger when a birthday month starts, and a customer who doesn't
-        visit their account that month doesn't see the offer. The month is counted in UTC, so near
-        the start or end of a month it can change a few hours early or late.
+        their birthday month, that block shows. A customer who doesn't visit their account that
+        month doesn't see it. The rule counts the month in UTC, so near the start or end of a
+        month it can change a few hours early or late.
+      </p>
+      <p id="account-birthday-flow">
+        The app sends no email itself. To send one, use <strong>Shopify Flow</strong>: start a
+        workflow with the trigger <strong>Customer's birthday month started</strong> and have it
+        send a marketing email, add a tag, or pass the customer to your email app. It fires once a
+        year for each customer who answered, shortly after the month starts in your store's time
+        zone, and carries the customer and their birthday. A customer who adds a birthday during
+        that month gets it the next day. It needs the Growth plan or higher, like every account
+        block.
       </p>
       <div class="callout callout--limit">
         <p>
