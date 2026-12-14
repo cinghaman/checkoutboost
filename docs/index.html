@@ -1242,7 +1242,7 @@
         <li>Placed at least N orders, or fewer than N</li>
         <li>Spent at least an amount, in your store currency</li>
         <li>No order in the last N days (customers who never ordered don't match)</li>
-        <li>Birthday is this month, from a Profile fields question with the key <code>birthday</code></li>
+        <li>Birthday is this month, from a Profile fields question with the key <code>birthday</code> (see <a href="#account-birthday">Birthday offers</a>)</li>
       </ul>
       <p>
         Order count and amount spent come from Shopify's customer record, which may not count
@@ -1315,6 +1315,43 @@
         Customer accounts page. Click <strong>Also save answers on the customer in Shopify</strong>
         in the block's settings and grant the permission, and answers are also saved to a
         <em>Profile answers</em> field on the customer in Shopify admin.
+      </p>
+      <p>
+        Only customers signed in to the new customer accounts see the questions. Guests at
+        checkout never see them, so a store where most people check out as guests collects few
+        answers.
+      </p>
+
+      <h3 id="account-profile-answers-field">The Profile answers field</h3>
+      <p>
+        It is one <strong>JSON</strong> metafield on the customer, owned by the app (key
+        <code>profile_answers</code> in the app's own namespace), that holds every answer under its
+        key, for example <code>{"birthday": "1990-03-14", "size": "M"}</code>. Dates are saved as
+        <code>YYYY-MM-DD</code>. You can read it on the customer page in Shopify admin, but not
+        edit it there. The app's own copy of the answers is the one it uses; the field is a mirror.
+      </p>
+      <p>
+        Because the birthday sits inside JSON rather than in a date field of its own:
+      </p>
+      <ul>
+        <li>Shopify customer segments can't filter on it, so you can't build a "birthday this
+        month" segment from it.</li>
+        <li>Shopify Email and Klaviyo don't read it as a birthday. To send a birthday email, copy
+        the date into that tool's own birthday or date property, for example with Shopify Flow or
+        an import.</li>
+        <li>Shopify Flow, the Admin API and exports can read the field and pull the birthday
+        out of it.</li>
+      </ul>
+
+      <h3 id="account-birthday">Birthday offers</h3>
+      <p>
+        Add a date question with the key <code>birthday</code>, then give another account block,
+        such as a <a href="#customer-accounts">Discount code</a> block, the audience rule
+        <em>Birthday is this month</em>. When a signed-in customer opens their account during
+        their birthday month, that block shows. Nothing else happens: the app sends no email, no
+        text and no Shopify Flow trigger when a birthday month starts, and a customer who doesn't
+        visit their account that month doesn't see the offer. The month is counted in UTC, so near
+        the start or end of a month it can change a few hours early or late.
       </p>
       <div class="callout callout--limit">
         <p>

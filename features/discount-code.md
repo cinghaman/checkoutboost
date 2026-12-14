@@ -50,7 +50,7 @@ Yes. The block shows it with a button that applies it and opens your store.
 
 ### Can I send a birthday discount?
 
-Show the block to customers whose birthday is this month. Their birthday comes from a Profile fields question.
+Not by email. The app sends no birthday email and has no birthday automation. The block shows your code on the account pages to signed-in customers whose birthday is this month, when they visit. Their birthday comes from a Profile fields question.
 
 ### Does each customer get a unique code?
 

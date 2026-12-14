@@ -74,11 +74,11 @@
    "operatingSystem": "Shopify",
    "url": "https://smartcheckoutwidgets.com/",
    "image": "https://smartcheckoutwidgets.com/images/features/profile-fields.webp",
-   "description": "Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can drive birthday-month offers.",
+   "description": "Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month. No email is sent.",
    "featureList": [
     "Three answer types: Text, a date, or a pick from your list.",
-    "Saved in Shopify: Optionally to a Profile answers field on the customer.",
-    "Birthday offers: Show blocks to customers whose birthday is this month.",
+    "Saved in Shopify: Optionally to a Profile answers field on the customer, as JSON. Segments and email tools can’t read the birthday from it directly.",
+    "Birthday offers: Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. No email is sent. Guest-checkout stores collect nothing.",
     "Private: Answers are deleted when Shopify asks to erase a customer’s data."
    ],
    "publisher": {
@@ -144,7 +144,15 @@
      "name": "Can I collect customer birthdays on Shopify?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Add a date question with the key “birthday” and use it to show birthday-month offers."
+      "text": "Yes, from signed-in customers. Add a date question with the key “birthday” and use it to show a block, such as a discount code, on their account pages during their birthday month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it send a birthday email?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Customers see the offer when they visit their account that month. For an email, copy the birthday into your email tool’s own birthday field."
      }
     },
     {
@@ -152,7 +160,7 @@
      "name": "Where are the answers saved?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "In the app’s Customer accounts page and, with your permission, on the customer in Shopify admin."
+      "text": "In the app’s Customer accounts page and, with your permission, in one JSON field called Profile answers on the customer in Shopify admin. Shopify segments, Shopify Email and Klaviyo can’t filter on a birthday inside it."
      }
     },
     {
@@ -226,36 +234,36 @@
       <ol class="lp-journey" aria-label="Where it shows in the buying journey"><li>Product page</li><li>Cart</li><li>Checkout</li><li>Thank you</li><li>Order status</li><li class=is-here>Account<span class=visually-hidden> (here)</span></li></ol>
       <div class="demo">
         <div class="demo__col">
-          <ol class="demo__steps"><li><button type="button" class="demo__step" aria-current=step><strong>Your questions</strong><span>Birthday and usual size, on their profile.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>A date</strong><span>They add a birthday.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>A choice</strong><span>They pick a size from your list.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>Saved</strong><span>On the customer, ready to use.</span><i></i></button></li></ol>
+          <ol class="demo__steps"><li><button type="button" class="demo__step" aria-current=step><strong>Your questions</strong><span>Birthday and usual size, on their profile.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>A date</strong><span>They add a birthday.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>A choice</strong><span>They pick a size from your list.</span><i></i></button></li><li><button type="button" class="demo__step"><strong>Saved</strong><span>In the app, and on the customer if you allow it.</span><i></i></button></li></ol>
           <div class="demo__foot"><button type="button" class="demo__play" aria-label="Play walkthrough"><svg class="i-play" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg><svg class="i-pause" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></button><span>* Artist’s impression. Your store’s theme, fonts and colours will differ.</span></div>
         </div>
-        <figure class="stage" role="img" aria-label="Animated walkthrough: Your questions. Birthday and usual size, on their profile. A date. They add a birthday. A choice. They pick a size from your list. Saved. On the customer, ready to use."><div class="stage__frame" aria-hidden="true"><div class="stage__bar"><i></i><i></i><i></i><span>account.yourstore.com/profile</span></div><div class="stage__view"><div class="stage__cam"><div class="u u-page"><div class="u-nav"><strong>Your store</strong><span>Shop</span><span>Orders</span><span class=is-on>Profile</span></div><div class="u-main" style="background:none"><div class="u-app" data-hl="0"><p class="u-h">A little about you</p><div class="u-field" data-cur="1"><small>Birthday</small><span><span data-type="1:14 March"></span></span></div><div class="u-stack"><p class="u-m" >Usual size</p><div class="u-chips"><span class="u-chip" >XS</span><span class="u-chip" >S</span><span class="u-chip" data-cur=2 data-on=2+>M</span><span class="u-chip" >L</span><span class="u-chip" >XL</span></div></div><span class="u-btn u-btn--v" data-cur="3"><span data-txt="0:Save|3:Saved ✓">Save</span></span></div><div class="u-fx" data-show="3"><div><div class="u-card" data-hl="3"><p class="u-h">In Shopify admin</p><div class="u-row" ><span>Birthday</span><span><b>14 March</b></span></div><div class="u-row" ><span>Usual size</span><span><b>M</b></span></div></div></div></div></div></div><div class="stage__cursor"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 2l15 11-7 1.2 4 7-3 1.6-3.9-7L4 20z" fill="#17132b" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div></div></div></div></figure>
+        <figure class="stage" role="img" aria-label="Animated walkthrough: Your questions. Birthday and usual size, on their profile. A date. They add a birthday. A choice. They pick a size from your list. Saved. In the app, and on the customer if you allow it."><div class="stage__frame" aria-hidden="true"><div class="stage__bar"><i></i><i></i><i></i><span>account.yourstore.com/profile</span></div><div class="stage__view"><div class="stage__cam"><div class="u u-page"><div class="u-nav"><strong>Your store</strong><span>Shop</span><span>Orders</span><span class=is-on>Profile</span></div><div class="u-main" style="background:none"><div class="u-app" data-hl="0"><p class="u-h">A little about you</p><div class="u-field" data-cur="1"><small>Birthday</small><span><span data-type="1:14 March"></span></span></div><div class="u-stack"><p class="u-m" >Usual size</p><div class="u-chips"><span class="u-chip" >XS</span><span class="u-chip" >S</span><span class="u-chip" data-cur=2 data-on=2+>M</span><span class="u-chip" >L</span><span class="u-chip" >XL</span></div></div><span class="u-btn u-btn--v" data-cur="3"><span data-txt="0:Save|3:Saved ✓">Save</span></span></div><div class="u-fx" data-show="3"><div><div class="u-card" data-hl="3"><p class="u-h">Saved answers</p><div class="u-row" ><span>Birthday</span><span><b>14 March</b></span></div><div class="u-row" ><span>Usual size</span><span><b>M</b></span></div></div></div></div></div></div><div class="stage__cursor"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 2l15 11-7 1.2 4 7-3 1.6-3.9-7L4 20z" fill="#17132b" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div></div></div></div></figure>
       </div>
     </div></section>
 
     <section class="lp-sec lp-answer"><div class="container lp-answer__grid">
-      <div><h2 class="lp-h2">What are profile fields?</h2><p>Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can drive birthday-month offers.</p></div>
+      <div><h2 class="lp-h2">What are profile fields?</h2><p>Profile fields add your own questions to the Shopify customer profile page: text, a date or a choice. Answers show in the app and can be saved to a field on the customer in Shopify admin. A birthday question can show a code on the account pages during the customer’s birthday month. No email is sent.</p></div>
       <dl class="lp-facts"><div><dt>Shows on</dt><dd>Account</dd></div><div><dt>Shopify plan</dt><dd>Shopify Basic and up, with new customer accounts</dd></div><div><dt>App plan</dt><dd>Growth, Advanced and Pro</dd></div><div><dt>Setup</dt><dd>Five minutes</dd></div></dl>
     </div></section>
 
     <section class="lp-sec"><div class="container">
       <h2 class="lp-h2">What you can do with it</h2>
-      <ul class="lp-can"><li><h3>Three answer types</h3><p>Text, a date, or a pick from your list.</p></li><li><h3>Saved in Shopify</h3><p>Optionally to a Profile answers field on the customer.</p></li><li><h3>Birthday offers</h3><p>Show blocks to customers whose birthday is this month.</p></li><li><h3>Private</h3><p>Answers are deleted when Shopify asks to erase a customer’s data.</p></li></ul>
+      <ul class="lp-can"><li><h3>Three answer types</h3><p>Text, a date, or a pick from your list.</p></li><li><h3>Saved in Shopify</h3><p>Optionally to a Profile answers field on the customer, as JSON. Segments and email tools can’t read the birthday from it directly.</p></li><li><h3>Birthday offers</h3><p>Signed-in customers on new customer accounts see the questions, and a block shows them a code during their birthday month when they visit. No email is sent. Guest-checkout stores collect nothing.</p></li><li><h3>Private</h3><p>Answers are deleted when Shopify asks to erase a customer’s data.</p></li></ul>
     </div></section>
 
     <section class="lp-sec" style="padding-top:0"><div class="container">
       <h2 class="lp-h2">When to use it</h2>
-      <div class="table-wrap"><table class="lp-uses"><thead><tr><th scope="col">If you have</th><th scope="col">Try this</th></tr></thead><tbody><tr><td>Clothing</td><td>Usual size</td></tr><tr><td>Beauty</td><td>Skin type</td></tr><tr><td>Every store</td><td>Birthday, with a code that month</td></tr></tbody></table></div>
+      <div class="table-wrap"><table class="lp-uses"><thead><tr><th scope="col">If you have</th><th scope="col">Try this</th></tr></thead><tbody><tr><td>Clothing</td><td>Usual size</td></tr><tr><td>Beauty</td><td>Skin type</td></tr><tr><td>Every store</td><td>Birthday, with a code on their account that month</td></tr></tbody></table></div>
     </div></section>
 
     <section class="lp-sec lp-answer"><div class="container lp-two">
       <div><h2 class="lp-h2">How to set it up</h2><ol class="lp-steps"><li><span>Create a Profile fields block and write your questions.</span></li><li><span>In Shopify’s checkout editor, open the page and add Account blocks.</span></li><li><span>Save, then sign in to your store to check it.</span></li></ol></div>
-      <div><h2 class="lp-h2">Good to know</h2><ul class="lp-know"><li>Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.</li><li>Keep each question’s key the same once people have answered.</li><li>Ask only for what you will use.</li></ul><p class="lp-links"><a href="/docs/#account-profile-fields">Documentation</a><a href="/blog/customize-shopify-customer-account-pages/">Customer accounts guide</a><a href="/blog/best-shopify-customer-account-apps-2027/">Best Shopify customer account apps for 2027</a></p></div>
+      <div><h2 class="lp-h2">Good to know</h2><ul class="lp-know"><li>Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.</li><li>Only signed-in customers see the questions. If most of your customers check out as guests, few answers will come in.</li><li>Birthday offers show on the account pages. The app sends no email and starts no Flow when a birthday month begins.</li><li>Keep each question’s key the same once people have answered.</li><li>Ask only for what you will use.</li></ul><p class="lp-links"><a href="/docs/#account-profile-fields">Documentation</a><a href="/blog/customize-shopify-customer-account-pages/">Customer accounts guide</a><a href="/blog/best-shopify-customer-account-apps-2027/">Best Shopify customer account apps for 2027</a></p></div>
     </div></section>
 
     <section class="lp-sec lp-faq" id="faq"><div class="container">
       <h2 class="lp-h2">Questions</h2>
-      <div class="faq-list"><details class="faq-item"><summary>Can I collect customer birthdays on Shopify?</summary><p>Yes. Add a date question with the key “birthday” and use it to show birthday-month offers.</p></details><details class="faq-item"><summary>Where are the answers saved?</summary><p>In the app’s Customer accounts page and, with your permission, on the customer in Shopify admin.</p></details><details class="faq-item"><summary>Do customers have to answer?</summary><p>No. Questions sit on the profile page and never block an order.</p></details><details class="faq-item"><summary>Do I need Shopify Plus for profile fields?</summary><p>No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.</p></details><details class="faq-item"><summary>What does it cost?</summary><p>It is included from the Growth plan at $29 a month, for up to 1,000 orders, with a 7-day free trial.</p></details></div>
+      <div class="faq-list"><details class="faq-item"><summary>Can I collect customer birthdays on Shopify?</summary><p>Yes, from signed-in customers. Add a date question with the key “birthday” and use it to show a block, such as a discount code, on their account pages during their birthday month.</p></details><details class="faq-item"><summary>Does it send a birthday email?</summary><p>No. Customers see the offer when they visit their account that month. For an email, copy the birthday into your email tool’s own birthday field.</p></details><details class="faq-item"><summary>Where are the answers saved?</summary><p>In the app’s Customer accounts page and, with your permission, in one JSON field called Profile answers on the customer in Shopify admin. Shopify segments, Shopify Email and Klaviyo can’t filter on a birthday inside it.</p></details><details class="faq-item"><summary>Do customers have to answer?</summary><p>No. Questions sit on the profile page and never block an order.</p></details><details class="faq-item"><summary>Do I need Shopify Plus for profile fields?</summary><p>No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.</p></details><details class="faq-item"><summary>What does it cost?</summary><p>It is included from the Growth plan at $29 a month, for up to 1,000 orders, with a 7-day free trial.</p></details></div>
     </div></section>
 
     <section class="lp-sec" style="padding-top:0"><div class="container">
