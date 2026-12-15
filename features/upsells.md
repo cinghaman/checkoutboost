@@ -38,6 +38,7 @@
 
 ## Good to know
 
+- Show from and Show until dates start and end an offer on their own.
 - On Thank you and Order status pages an offer opens a new cart at the normal price.
 - An order discount that does not combine with product discounts can cancel the offer’s price.
 - Adding inside checkout needs Shopify Plus.

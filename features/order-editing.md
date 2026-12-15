@@ -23,6 +23,7 @@
 - **Swap a variant:** Another size or colour of the same product, in stock, at the same price.
 - **Lower or cancel:** Reduce a quantity or cancel. Shopify works out the refund.
 - **Hold fulfilment:** Keep new orders on hold until the window closes, so nothing ships first.
+- **Edits by product:** See the share of each product’s orders that customers changed, and the most common swap.
 
 ## When to use it
 

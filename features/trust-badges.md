@@ -38,6 +38,7 @@
 
 ## Good to know
 
+- Show from and Show until dates start and end a badge on their own.
 - Only show claims you can back up, such as a certification you hold.
 - The checkout page itself needs Shopify Plus.
 

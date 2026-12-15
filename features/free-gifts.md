@@ -41,6 +41,7 @@
 - Give gift products a normal price. The app discounts them to zero.
 - Buy it now and express buttons skip the cart, so gifts on those orders need Shopify Plus.
 - Gift codes and letting shoppers choose are Plus features.
+- The app does not swap in another product when a gift sells out. You choose the replacement.
 
 ## Questions
 
@@ -55,6 +56,10 @@ No. Shopify applies the discount only if the shopper adds the item. This app add
 ### What happens if the cart drops below the minimum?
 
 The gift is removed from the cart.
+
+### What happens when the free gift sells out?
+
+It stops being added, and comes out of carts that already hold it. Other gifts in the offer are still given. This needs inventory tracking on, and “Continue selling when out of stock” off, for the gift in Shopify.
 
 ### Do I need Shopify Plus for free gifts?
 

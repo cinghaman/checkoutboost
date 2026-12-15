@@ -41,6 +41,7 @@
 - Only Shopify Plus stores can add apps to the checkout page, so this needs Plus.
 - One gift code works per order unless you allow several.
 - Give gift products a normal price so the discount can be removed cleanly.
+- Sold-out gifts are left out of the list, so shoppers pick from what is in stock.
 
 ## Questions
 

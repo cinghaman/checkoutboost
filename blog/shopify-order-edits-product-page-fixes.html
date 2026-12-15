@@ -45,7 +45,7 @@
     "https://smartcheckoutwidgets.com/images/og/shopify-order-edits-product-page-fixes.webp"
   ],
   "datePublished": "2026-10-20",
-  "dateModified": "2026-11-25",
+  "dateModified": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "Smart Checkout Widgets",
@@ -78,7 +78,7 @@
       "name": "Where can I see which orders customers edited?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On the Order editing page in Smart Checkout Widgets, under Recent activity, and in Shopify by filtering orders by the Customer edited tag."
+        "text": "On the Order editing page in Smart Checkout Widgets, under Recent activity. Edits by product on the same page sums them up per product. You can also find them in Shopify by filtering orders by the Customer edited tag."
       }
     },
     {
@@ -94,7 +94,7 @@
       "name": "How many edits on a product is too many?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare edits with orders for that product rather than counting edits alone. A few edits on a best seller is normal. A high share of its orders getting the same swap points at the product page."
+        "text": "Look at the share of that product's orders, not the number of edits. The Edits by product table on the Order editing page shows it for the last 30 days. A few edits on a best seller is normal. A high share of its orders getting the same swap points at the product page."
       }
     },
     {
@@ -179,7 +179,8 @@
 <h2>Where to find the record</h2>
 <ul>
   <li>The Order editing page in Smart Checkout Widgets shows how many customer edits you had in the last 30 days, and a <strong>Recent activity</strong> list with when, which order, what changed and the detail. It shows 25 rows a page and keeps 90 days. Refused and failed edits get their own badge.</li>
-  <li>In Shopify, every edited order is tagged <em>Customer edited</em>. Swaps, quantity changes and cancellations also carry a note. Filter your orders by that tag and export them to sort by product.</li>
+  <li>On the same page, <strong>Edits by product</strong> lists up to ten products customers changed in the last 30 days, with the number of orders, how many were edited, the share and the most common swap.</li>
+  <li>In Shopify, every edited order is tagged <em>Customer edited</em>. Swaps, quantity changes and cancellations also carry a note. Filter your orders by that tag to open them one by one.</li>
 </ul>
 
 <h2>Patterns and what they usually mean</h2>
@@ -201,15 +202,15 @@
 <p>Treat each row as a guess to check. Three swaps on a product that sold three hundred units is noise. Thirty is a pattern.</p>
 
 <h2>Count edits per product, not in total</h2>
-<p>A rising total edit count can just mean you sold more. What matters is the share of each product's orders that get edited. Export the <em>Customer edited</em> orders and your orders for the same period, count both by product, and compare. A product where one order in ten gets a size swap needs its page looked at.</p>
+<p>A rising total edit count can just mean you sold more. What matters is the share of each product's orders that get edited. The Edits by product table works this out for the last 30 days. An order counts as edited when the customer swapped the product, lowered its quantity or asked to remove it. Only orders placed while editing is on are counted, so a product's share isn't watered down by older orders. For a longer period, export the <em>Customer edited</em> orders and all your orders, and count both by product. A product where one order in ten gets a size swap needs its page looked at.</p>
 
 <h2>A monthly 20-minute review</h2>
 <ol>
-  <li>Open the Order editing page and read through the last month's activity.</li>
-  <li>Write down any product with more than a couple of swaps, and which way they went.</li>
+  <li>Open the Order editing page and look at Edits by product for the last 30 days.</li>
+  <li>Write down any product with a high share of edited orders, and its most common swap.</li>
   <li>Count the address fixes. The app's list doesn't store addresses, so open the orders in Shopify to see what changed.</li>
   <li>Check refused edits, and why they were refused.</li>
-  <li>Pick one fix, make it, and check next month whether that product's edits dropped.</li>
+  <li>Pick one fix, make it, and check next month whether that product's share dropped.</li>
 </ol>
 
 <h2>Why the edit log is easier to read than support email</h2>
@@ -223,7 +224,7 @@
           <div class="faq-list">
           <details class="faq-item">
             <summary>Where can I see which orders customers edited?</summary>
-            <p>On the Order editing page in Smart Checkout Widgets, under Recent activity, and in Shopify by filtering orders by the Customer edited tag.</p>
+            <p>On the Order editing page in Smart Checkout Widgets, under Recent activity. Edits by product on the same page sums them up per product. You can also find them in Shopify by filtering orders by the Customer edited tag.</p>
           </details>
           <details class="faq-item">
             <summary>How long is the edit history kept?</summary>
@@ -231,7 +232,7 @@
           </details>
           <details class="faq-item">
             <summary>How many edits on a product is too many?</summary>
-            <p>Compare edits with orders for that product rather than counting edits alone. A few edits on a best seller is normal. A high share of its orders getting the same swap points at the product page.</p>
+            <p>Look at the share of that product's orders, not the number of edits. The Edits by product table on the Order editing page shows it for the last 30 days. A few edits on a best seller is normal. A high share of its orders getting the same swap points at the product page.</p>
           </details>
           <details class="faq-item">
             <summary>Can I see failed or refused edits?</summary>

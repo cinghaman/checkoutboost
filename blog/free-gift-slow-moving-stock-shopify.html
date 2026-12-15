@@ -45,7 +45,7 @@
     "https://smartcheckoutwidgets.com/images/og/free-gift-slow-moving-stock-shopify.webp"
   ],
   "datePublished": "2026-10-14",
-  "dateModified": "2026-11-30",
+  "dateModified": "2026-12-15",
   "author": {
     "@type": "Organization",
     "name": "Smart Checkout Widgets",
@@ -95,6 +95,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. Customer choice shows several gifts and lets the buyer pick, with a cap on how many they take. The picker in checkout needs Shopify Plus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when the free gift sells out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It stops being added, and comes out of carts that already hold it, as long as the gift tracks inventory and isn't set to keep selling when out of stock. The app doesn't swap in another product, so choose the next gift yourself. With customer choice on Shopify Plus, sold-out gifts are left out of the list."
       }
     },
     {
@@ -207,8 +215,16 @@
   <li>Gift discounts always combine with your other product, order and shipping discounts.</li>
   <li>With an automatic gift, you can block discount codes while the gift is in the cart and show your own message.</li>
   <li>On paid plans you can limit a gift to certain customers, for example a VIP tag.</li>
-  <li>When one gift is nearly gone, duplicate the campaign and swap in the next product.</li>
 </ul>
+
+<h2>What happens when the gift runs out</h2>
+<p>The gift stops by itself. Once Shopify shows the product as sold out, the app no longer adds it, and takes it out of carts that already hold it. Two stock settings in Shopify decide this, so check them before you start:</p>
+<ul>
+  <li><strong>Inventory tracked</strong> is on for the gift. Without it, Shopify never counts the product as sold out.</li>
+  <li><strong>Continue selling when out of stock</strong> is off. If it's on, the gift is still given at zero and you owe customers stock you don't have.</li>
+</ul>
+<p>The app doesn't move on to the next product for you. To clear several products in a row, clone the gift, pick the next product and set it to start when you end the first one. If both run at the same minimum, shoppers get both gifts.</p>
+<p>On Shopify Plus, customer choice does most of this without you. Sold-out gifts drop off the list and shoppers pick from the ones left, so put all your slow sellers in one offer.</p>
 
 <h2>Check whether it worked</h2>
 <p>The app's Results page shows orders with a gift, gifts given and their value, and the average order value of gift orders next to orders without one, for the last 7, 30 or 90 days. Bigger gift orders are a good sign, but they don't prove the gift caused it: buyers who were already spending more also qualify. Compare against the weeks before the offer as well.</p>
@@ -227,6 +243,10 @@
           <details class="faq-item">
             <summary>Can customers choose their free gift?</summary>
             <p>Yes. Customer choice shows several gifts and lets the buyer pick, with a cap on how many they take. The picker in checkout needs Shopify Plus.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens when the free gift sells out?</summary>
+            <p>It stops being added, and comes out of carts that already hold it, as long as the gift tracks inventory and isn&#x27;t set to keep selling when out of stock. The app doesn&#x27;t swap in another product, so choose the next gift yourself. With customer choice on Shopify Plus, sold-out gifts are left out of the list.</p>
           </details>
           <details class="faq-item">
             <summary>What happens if the gift is removed but the order still goes through?</summary>

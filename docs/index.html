@@ -593,8 +593,8 @@
       </p>
       <h3 id="show-dates">Show dates</h3>
       <p>
-        Custom banner and Custom content widgets have optional <strong>Show from</strong> and
-        <strong>Show until</strong> dates, in your store's time zone. The widget shows from the
+        Custom banner, Custom content, Trust badges and Upsell widgets have optional
+        <strong>Show from</strong> and <strong>Show until</strong> dates, in your store's time zone. The widget shows from the
         first day through the end of the last, then disappears without any edits. In a Custom
         banner or Custom content block with no Widget ID, the block shows the first widget whose
         dates include today. So a "last days for Christmas delivery" banner that ends on
@@ -711,6 +711,16 @@
         <li>After you change the gift products on a discount, save it again so checkout picks up the new setup.</li>
       </ul>
 
+      <h3 id="gift-sold-out">When a gift sells out</h3>
+      <ul>
+        <li>A sold-out gift is not added. If the offer gives several gifts, the others still are.</li>
+        <li>If a gift sells out while it is in a cart, it comes out the next time the cart changes or a page loads. On Shopify Plus the checkout block takes it out in checkout as well.</li>
+        <li>When the gift is back in stock, it is added again. You don't need to change the offer.</li>
+        <li>The app goes by the stock settings in Shopify. If the gift doesn't track inventory, or is set to keep selling when out of stock, it is still given at zero. To stop at zero, track its inventory and turn off <strong>Continue selling when out of stock</strong>.</li>
+        <li>The app doesn't swap in another product. To replace a gift, edit the offer, or <strong>Clone</strong> it, choose the new product and end the old one. If both run at the same minimum, shoppers get both gifts.</li>
+        <li>With <a href="#customer-choice-gifts">customer choice</a>, sold-out gifts are left out of the list and shoppers pick from the rest.</li>
+      </ul>
+
       <h3 id="customer-choice-gifts">Customer choice</h3>
       <p>
         Instead of one fixed gift, you can offer several and let the buyer pick. You can cap
@@ -730,10 +740,12 @@
           <code>properties</code>) and <code>Shopify.currency.rate</code> as
           <code>currency_rate</code>. The answer's <code>add</code> list is the set of gifts the
           cart should hold, each once, with the line properties to use. Remove any line with
-          <code>_scw_gift</code> that is not in it.</li>
+          <code>_scw_gift</code> that is not in it. Sold-out gifts are left out.</li>
         <li><strong>Gift codes:</strong> <code>GET /apps/scw/gift?code=YOURCODE</code>, add the gift
           with the line properties it gets back, then apply the code and read
-          <code>discount_codes[].applicable</code> from <code>/cart.js</code>.</li>
+          <code>discount_codes[].applicable</code> from <code>/cart.js</code>. This answer
+          doesn't check stock, so add each gift in its own request: Shopify refuses the whole
+          request if one item in it is sold out.</li>
       </ul>
       <p>
         Without Shopify Plus nothing at checkout removes a gift, so a custom cart must take gifts
@@ -1220,6 +1232,13 @@
         Edited orders are tagged <code>Customer edited</code>. Shopify emails the customer
         about variant swaps, refunds and cancellations. The Order Editing page lists
         customer edits and any hold that could not be placed or released, kept for 90 days.
+      </p>
+      <p>
+        <strong>Edits by product</strong> on the same page covers the last 30 days. For up to ten
+        products it shows the number of orders, how many of them were edited, that share as a
+        percentage and the most common swap, such as M to L. An order counts as edited when the
+        customer swapped the product, lowered its quantity or asked to remove it. Only orders
+        placed while editing is on are counted, and the table appears after the first edit.
       </p>
       <p>
         Removal requests are not tagged, because nothing on the order has changed yet. Shopify
