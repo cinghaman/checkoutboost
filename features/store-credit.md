@@ -39,13 +39,13 @@
 ## Good to know
 
 - Needs Shopify’s new customer accounts. Legacy accounts cannot show app blocks.
-- You issue credit in Shopify. The block displays it.
+- You issue credit in Shopify, which already shows the balance in the account header. The block gives it more room on the page.
 
 ## Questions
 
 ### How do customers see store credit on Shopify?
 
-This block puts the balance on their Orders and Profile pages.
+In the new customer accounts, Shopify shows the balance in the header of every account page and at checkout. This block adds it to the Orders and Profile pages themselves, where you choose who sees it.
 
 ### Can the app issue store credit?
 

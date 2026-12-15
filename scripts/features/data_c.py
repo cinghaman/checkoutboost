@@ -39,15 +39,15 @@ page('store-credit', 'accounts', 'Store credit', sp=ACC, ap=GROW, on=['Account']
  h1='Remind them they have <em>money to spend</em>.', title='Show Store Credit Balance in Shopify Accounts',
  desc='Show customers their Shopify store credit balance on the Orders and Profile pages. Hidden when they have none. Growth plan and up.',
  card='Their balance, where they will notice it.',
- sub='Credit nobody remembers brings nobody back. Put the balance at the top of the account page.',
+ sub='Shopify shows the balance in the account header. This block puts it on the page itself, next to their orders.',
  what='The Store credit block shows signed-in customers their Shopify store credit balance on the Profile and Orders pages. It reads the balance Shopify already holds, and stays hidden for customers who have none.',
  setup='Two minutes',
  demo=[('A refund as credit', 'You issue $24 in Shopify.'), ('Ana signs in', 'The balance is the first thing on the page.'), ('She goes shopping', 'Credit is spent at checkout, as Shopify does it.'), ('Nothing left, nothing shown', 'The block hides at zero.')],
  scene=lambda: account('Orders', fx('1-2', app('<div class="u-row"><div>' + m('Your store credit') + '<b style="font-size:24px">$24.00</b></div><span class="u-btn u-btn--s u-btn--v" data-cur="2">Shop now</span></div>', 'data-hl="1"')) + fx('0', app('<div class="u-row"><span>Refund issued as store credit</span><b>$24.00</b></div>', w=True)) + card(MENU + CANDLE) + fx('3', card('<div class="u-row"><b>Order #1064</b>' + tag('Paid with store credit', 'u-tag--g') + '</div>', 'data-hl="3"'))),
  can=[('Real balance', 'Read from Shopify, so it is always right.'), ('Quiet when empty', 'Customers without credit see nothing.'), ('Two places', 'Orders and Profile pages.'), ('Rules', 'Limit who sees it by tag, orders or spend.')],
  uses=[('Refunds as credit', 'Orders page'), ('Goodwill credit', 'Profile page'), ('Winning customers back', 'Add a “no order in 60 days” rule')],
- steps=['Create a Store credit block.'] + ASTEPS, know=[AKNOW, 'You issue credit in Shopify. The block displays it.'],
- faq=[('How do customers see store credit on Shopify?', 'This block puts the balance on their Orders and Profile pages.'), ('Can the app issue store credit?', 'No. Issue it in Shopify admin, and the block shows it.'), ('What do customers without credit see?', 'Nothing. The block hides itself.')],
+ steps=['Create a Store credit block.'] + ASTEPS, know=[AKNOW, 'You issue credit in Shopify, which already shows the balance in the account header. The block gives it more room on the page.'],
+ faq=[('How do customers see store credit on Shopify?', 'In the new customer accounts, Shopify shows the balance in the header of every account page and at checkout. This block adds it to the Orders and Profile pages themselves, where you choose who sees it.'), ('Can the app issue store credit?', 'No. Issue it in Shopify admin, and the block shows it.'), ('What do customers without credit see?', 'Nothing. The block hides itself.')],
  blog=[('customize-shopify-customer-account-pages', 'Customer accounts guide')], rel=['vip-status', 'discount-code', 'customer-accounts'])
 
 page('discount-code', 'accounts', 'Discount code block', sp=ACC, ap=GROW, on=['Order status', 'Account'], docs='customer-accounts',

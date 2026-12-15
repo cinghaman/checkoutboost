@@ -449,7 +449,7 @@
           <tbody>
             <tr><td>Widgets</td><td>Blocks you place in checkout or on the Thank you and Order status pages.</td><td>Shopify Basic and up on Thank you and Order status; the checkout page needs Plus</td></tr>
             <tr><td>Checkout Gifts</td><td>Free products given by an automatic discount or a discount code.</td><td>Shopify Basic and up: automatic gifts are added in the cart with the theme embed. Gift codes, customer choice and Buy it now need Plus</td></tr>
-            <tr><td>Payment Customizations</td><td>Hide, rename or reorder payment methods.</td><td>Shopify Basic and up</td></tr>
+            <tr><td>Payment Customizations</td><td>Hide, rename or reorder payment methods.</td><td>Shopify Basic and up. In the US and Canada, credit card payments need Plus (<a href="#payment-rules">limits</a>)</td></tr>
             <tr><td>Shipping Customizations</td><td>Hide, rename or reorder delivery options.</td><td>Shopify Basic and up</td></tr>
             <tr><td>Delivery Dates</td><td>Lets shoppers choose a delivery or pickup date before they check out. Paid plans.</td><td>Shopify Basic and up</td></tr>
             <tr><td>Order Editing</td><td>Lets customers change their own order after buying. Pro plan.</td><td>Shopify Basic and up</td></tr>
@@ -599,8 +599,8 @@
         banner or Custom content block with no Widget ID, the block shows the first widget whose
         dates include today. So a "last days for Christmas delivery" banner that ends on
         December 14 and an "arrives after Christmas" banner that starts on December 15 can share
-        one block and hand over on their own. Show dates work in the named blocks and in customer
-        accounts; the Smart Checkout Widget block ignores them.
+        one block and hand over on their own. Show dates work wherever the widget shows: in the
+        named blocks, in the Smart Checkout Widget block and in customer accounts.
       </p>
 
       <h2 id="survey">Post-purchase survey</h2>
@@ -955,6 +955,16 @@
         Payment and shipping rules share one set of conditions, so a condition means the same
         thing in either place.
       </p>
+      <p>
+        Shopify limits some payment methods for every app, and a rule aimed at one of them does
+        nothing:
+      </p>
+      <ul>
+        <li>Below Shopify Plus, stores in the US and Canada can't hide, rename or reorder credit card payments. Other methods work on Basic and up.</li>
+        <li>Wallets such as Shop Pay, Apple Pay and Google Pay can be hidden, but not renamed or reordered.</li>
+        <li>Cash on delivery and other manual methods have no such limits.</li>
+      </ul>
+      <p>See Shopify's <a href="https://shopify.dev/docs/apps/build/checkout/payments" target="_blank" rel="noopener noreferrer">payment customization limits</a>.</p>
 
       <h2 id="delivery-dates">Delivery dates</h2>
       <p>

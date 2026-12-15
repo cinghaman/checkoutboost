@@ -38,6 +38,7 @@
 
 ## Good to know
 
+- Shopify limits some methods for every app. Below Plus, stores in the US and Canada cannot change credit card payments. Wallets such as Shop Pay and Apple Pay can be hidden, but not renamed or reordered.
 - Customer conditions such as tags only match signed-in customers.
 - Methods match by name, so a rule on “Cash” catches every method with that word in it.
 
