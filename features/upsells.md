@@ -5,7 +5,7 @@
 - Page: https://smartcheckoutwidgets.com/features/upsells/
 - Shows on: Product page, Cart, Checkout, Thank you, Order status, Account
 - Shopify plan: Shopify Basic and up
-- App plan: Every app plan, including free
+- App plan: Every app plan, including free; Growth and up on account pages
 - Setup: Ten minutes
 - Install: https://apps.shopify.com/smart-checkout-widgets
 - Last reviewed: 2026-12-10
@@ -63,4 +63,4 @@ No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan 
 
 ### What does it cost?
 
-It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000.
+It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000. Showing it on customer account pages needs Growth or higher.

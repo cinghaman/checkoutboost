@@ -113,7 +113,7 @@ page('gift-choice', 'grow', 'Gift choice and gift codes', sp=PLUS, ap=ANY, on=['
  faq=[('Can customers choose their free gift in Shopify?', 'On Shopify Plus, yes. Smart Checkout Widgets shows the gifts in checkout and caps how many each shopper takes.'), ('Can a discount code add a free gift?', 'Yes. On Plus the gift is added when the code is applied and removed with it.'), ('What can stores below Plus do?', 'They can give automatic gifts in the cart on Shopify Basic and up.')],
  blog=[('customer-choice-free-gift-shopify-checkout', 'Why choice works'), ('shopify-bogo-discount-code', 'BOGO codes guide')], rel=['free-gifts', 'upsells', 'custom-banner'])
 
-page('upsells', 'grow', 'Upsells', sp=BASIC, ap=ANY, on=['Product page', 'Cart', 'Checkout', 'Thank you', 'Order status', 'Account'], docs='upsells',
+page('upsells', 'grow', 'Upsells', sp=BASIC, ap='Every app plan, including free; Growth and up on account pages', on=['Product page', 'Cart', 'Checkout', 'Thank you', 'Order status', 'Account'], docs='upsells',
  h1='When the cart has this, <em>offer that</em>.', title='Shopify Upsell Rules for Cart, Product Page and Checkout',
  desc='Write upsells as rules: when the cart has X, offer Y at its own discount. Cart drawer and product pages on Shopify Basic and up, checkout on Plus.',
  card='Rule-based offers in the cart, on product pages and in checkout.',

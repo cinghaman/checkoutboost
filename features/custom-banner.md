@@ -1,11 +1,11 @@
 # Banners for Shopify Checkout and Thank You Page
 
-> Custom banner places an image with text and an optional link on Shopify checkout, Thank you, Order status and account pages. Text sits above, below or beside the image. Start and end dates, in your store’s time zone, show and hide the banner on their own.
+> Custom banner places an image with text and an optional link on Shopify checkout, Thank you and Order status pages, and on account pages from the Growth plan. Text sits above, below or beside the image. Start and end dates, in your store’s time zone, show and hide the banner on their own.
 
 - Page: https://smartcheckoutwidgets.com/features/custom-banner/
 - Shows on: Checkout, Thank you, Order status, Account
 - Shopify plan: Shopify Basic and up; Plus for the checkout page
-- App plan: Every app plan, including free
+- App plan: Every app plan, including free; Growth and up on account pages
 - Setup: Three minutes
 - Install: https://apps.shopify.com/smart-checkout-widgets
 - Last reviewed: 2026-12-10
@@ -45,7 +45,7 @@
 
 ### Can I add a banner to Shopify checkout?
 
-Yes, on Shopify Plus. On Basic and up you can add banners to the Thank you, Order status and account pages.
+Yes, on Shopify Plus. On Basic and up you can add banners to the Thank you and Order status pages, and to account pages on the Growth plan and up.
 
 ### Can a banner turn itself off?
 
@@ -61,4 +61,4 @@ Only for the checkout page itself. The Thank you and Order status pages work on 
 
 ### What does it cost?
 
-It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000.
+It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000. Showing it on customer account pages needs Growth or higher.

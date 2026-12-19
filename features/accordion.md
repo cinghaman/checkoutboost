@@ -1,11 +1,11 @@
 # FAQ Accordion for Shopify Checkout and Thank You Page
 
-> The Accordion widget adds collapsible questions and answers to the Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus. Shoppers tap a question to open it, so long policies take one line until someone needs them.
+> The Accordion widget adds collapsible questions and answers to the Shopify Thank you and Order status pages on Basic and up, to account pages on the Growth plan and up, and to checkout on Plus. Shoppers tap a question to open it, so long policies take one line until someone needs them.
 
 - Page: https://smartcheckoutwidgets.com/features/accordion/
 - Shows on: Checkout, Thank you, Order status, Account
 - Shopify plan: Shopify Basic and up; Plus for the checkout page
-- App plan: Every app plan, including free
+- App plan: Every app plan, including free; Growth and up on account pages
 - Setup: Three minutes
 - Install: https://apps.shopify.com/smart-checkout-widgets
 - Last reviewed: 2026-12-10
@@ -22,7 +22,7 @@
 - **As many items as you need:** Each has its own title and answer.
 - **Open or closed:** Start with all closed, all open or one open.
 - **One at a time or many:** Let several stay open together if you like.
-- **Every page:** Also in customer accounts on paid plans.
+- **Every page:** Also in customer accounts on the Growth plan and up.
 
 ## When to use it
 
@@ -61,4 +61,4 @@ Only for the checkout page itself. The Thank you and Order status pages work on 
 
 ### What does it cost?
 
-It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000.
+It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000. Showing it on customer account pages needs Growth or higher.

@@ -1,6 +1,7 @@
 from ui import *
 from data_a import page, BASIC, PLUS, ANY, GROW, PRO
 ALLP = ['Checkout', 'Thank you', 'Order status', 'Account']
+ANYACC = 'Every app plan, including free; Growth and up on account pages'
 BASICTY = 'Shopify Basic and up; Plus for the checkout page'
 
 page('order-editing', 'after', 'Order editing', sp=BASIC, ap=PRO, on=['Thank you', 'Order status'], docs='order-editing',
@@ -53,12 +54,12 @@ page('thank-you-page', 'after', 'Thank you and order status pages', sp=BASIC, ap
  faq=[('Can I customize the Shopify Thank you page without Plus?', 'Yes. Shopify lets apps add blocks to the Thank you and Order status pages on Basic, Shopify, Advanced and Plus.'), ('What should I put on the Thank you page?', 'Start with shipping answers, then a code for the next order, then a survey. Add one at a time.'), ('Do old scripts still work there?', 'Shopify replaced the old Thank you page, along with its additional scripts. App blocks are the supported way now.')],
  blog=[('shopify-thank-you-order-status-widgets', 'Thank you page guide'), ('shopify-thank-you-page-upgrade-what-to-add', 'After the page upgrade')], rel=['post-purchase-survey', 'thank-you-offers', 'order-editing'])
 
-page('trust-badges', 'trust', 'Trust badges', sp=BASICTY, ap=ANY, on=ALLP, docs='widgets',
+page('trust-badges', 'trust', 'Trust badges', sp=BASICTY, ap=ANYACC, on=ALLP, docs='widgets',
  h1='Answer the doubt <em>before</em> it costs you.', title='Trust Badges for Shopify Checkout and Thank You Page',
  desc='Add trust badges with your own icons and text to Shopify checkout (Plus) and the Thank you and Order status pages (Basic and up).',
  card='Your own badges beside the pay button and after the sale.',
  sub='Free returns. Secure payment. Ships tomorrow. Say it where people hesitate, next to the pay button.',
- what='Trust badges are small icons with a short line, such as “Free returns” or “Secure payment”, that you add to Shopify checkout, the Thank you and Order status pages and customer accounts. You upload the images, write the text and choose the layout.',
+ what='Trust badges are small icons with a short line, such as “Free returns” or “Secure payment”, that you add to Shopify checkout, the Thank you and Order status pages and, on the Growth plan and up, customer accounts. You upload the images, write the text and choose the layout.',
  setup='Three minutes',
  demo=[('A bare checkout', 'The shopper has a card in hand and a doubt.'), ('Badges by the button', 'Three promises, right where the decision is.'), ('One column or six', 'Change the columns and alignment to fit.'), ('And after the sale', 'The same badges reassure on the Thank you page.')],
  scene=lambda: checkout(CONTACT + sec('Payment', CARD) + btn(t('0:Pay now|3:Order confirmed ✓')) + fx('1', '<div class="u-grid3" data-hl="1">' + ''.join(f'<div class="u-tile">{i}<br>{n}</div>' for i, n in (('🔒', 'Secure payment'), ('↩', 'Free returns'), ('📦', 'Ships tomorrow'))) + '</div>') + fx('2+', '<div class="u-stack" data-hl="2 3">' + ''.join(f'<div class="u-row u-tile"><span>{i} &nbsp;{n}</span>{tag(x, "u-tag--n")}</div>' for i, n, x in (('🔒', 'Secure payment', 'Encrypted'), ('↩', 'Free returns', '30 days'), ('📦', 'Ships tomorrow', 'Before 2 pm'))) + '</div>'), SIDE),
@@ -85,12 +86,12 @@ page('payment-icons', 'trust', 'Payment icons', sp=BASICTY, ap=ANY, on=['Checkou
  faq=[('Do payment icons change which methods I accept?', 'No. They show logos. Set up methods in Shopify Payments settings.'), ('Can I show payment logos without Plus?', 'Yes, on the Thank you and Order status pages. The checkout page needs Plus.'), ('Why do I need a widget ID?', 'Payment icons use the general Smart Checkout Widget block, and the ID tells it which widget to show.')],
  blog=[('shopify-checkout-trust-badges-payment', 'Trust and payment guide')], rel=['trust-badges', 'payment-rules', 'custom-content'])
 
-page('custom-banner', 'trust', 'Custom banner', sp=BASICTY, ap=ANY, on=ALLP, docs='show-dates',
+page('custom-banner', 'trust', 'Custom banner', sp=BASICTY, ap=ANYACC, on=ALLP, docs='show-dates',
  h1='Say it with a <em>banner</em>.', title='Banners for Shopify Checkout and Thank You Page',
  desc='Add an image banner with text and a link to Shopify checkout or the Thank you page, and schedule when it shows. Basic and up, Plus for checkout.',
  card='Image, text and link, scheduled to the day.',
  sub='Last order dates, a holiday thank-you, a code for next time. Put it up today and let it take itself down.',
- what='Custom banner places an image with text and an optional link on Shopify checkout, Thank you, Order status and account pages. Text sits above, below or beside the image. Start and end dates, in your store’s time zone, show and hide the banner on their own.',
+ what='Custom banner places an image with text and an optional link on Shopify checkout, Thank you and Order status pages, and on account pages from the Growth plan. Text sits above, below or beside the image. Start and end dates, in your store’s time zone, show and hide the banner on their own.',
  setup='Three minutes',
  demo=[('A normal week', 'Nothing to announce, nothing on the page.'), ('1 December', 'The Christmas cutoff banner appears by itself.'), ('15 December', 'A second banner takes over in the same spot.'), ('26 December', 'Both are gone. You were on holiday.')],
  scene=lambda: checkout(app('<div class="u-row"><span>Today</span><b>' + t('0:20 November|1:1 December|2:15 December|3:26 December') + '</b></div>', w=True) + fx('1', f'<div class="u-ban" data-hl="1">{img("tin")}<div><b>Order by 14 December</b><p>and it arrives before Christmas</p></div></div>') + fx('2', f'<div class="u-ban" data-hl="2" style="background:#4b2fd0">{img("candle")}<div><b>Arrives after Christmas</b><p>Gift cards land in a minute</p></div></div>') + CONTACT + SHIP + btn('Continue'), SIDE),
@@ -98,35 +99,35 @@ page('custom-banner', 'trust', 'Custom banner', sp=BASICTY, ap=ANY, on=ALLP, doc
  uses=[('Holiday cutoffs', 'Two banners with back-to-back dates'), ('Next-order code', 'Banner on the Thank you page'), ('A delay', 'Plain banner, today only')],
  steps=['Create a Custom banner, add the image, text and dates.', 'Open the page in Shopify’s checkout editor.', 'Add the Custom banner block and save.'],
  know=['The checkout page itself needs Shopify Plus.', 'Put important words in the text, not inside the image, so everyone can read them.'],
- faq=[('Can I add a banner to Shopify checkout?', 'Yes, on Shopify Plus. On Basic and up you can add banners to the Thank you, Order status and account pages.'), ('Can a banner turn itself off?', 'Yes. Set Show until and it disappears at the end of that day.'), ('Can two banners share one spot?', 'Yes. Leave the block’s Widget ID empty and it shows the one whose dates include today.')],
+ faq=[('Can I add a banner to Shopify checkout?', 'Yes, on Shopify Plus. On Basic and up you can add banners to the Thank you and Order status pages, and to account pages on the Growth plan and up.'), ('Can a banner turn itself off?', 'Yes. Set Show until and it disappears at the end of that day.'), ('Can two banners share one spot?', 'Yes. Leave the block’s Widget ID empty and it shows the one whose dates include today.')],
  blog=[('shopify-holiday-shipping-cutoff-checkout-message', 'Holiday cutoff messages')], rel=['custom-content', 'trust-badges', 'shipping-rules'])
 
-page('custom-content', 'trust', 'Custom content', sp=BASICTY, ap=ANY, on=ALLP, docs='widgets',
+page('custom-content', 'trust', 'Custom content', sp=BASICTY, ap=ANYACC, on=ALLP, docs='widgets',
  h1='Your words, <em>your way</em>.', title='Custom Content Blocks for Shopify Checkout Pages',
- desc='Add your own text, images and links to Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus.',
+ desc='Add your own text, images and links to Shopify Thank you and Order status pages on Basic and up, account pages on Growth and up, and checkout on Plus.',
  card='Your own text, images and links, anywhere on the page.',
  sub='A note from the founder. Care instructions. A link to the size guide. Whatever your customers need to read.',
- what='Custom content is a free-form block for Shopify Thank you, Order status and account pages on Basic and up, and for checkout on Plus. You combine your own text, images and links, and can set the dates it shows. It suits messages where a banner is too rigid.',
+ what='Custom content is a free-form block for the Shopify Thank you and Order status pages on Basic and up, for account pages on the Growth plan and up, and for checkout on Plus. You combine your own text, images and links, and can set the dates it shows. It suits messages where a banner is too rigid.',
  setup='Five minutes',
  demo=[('An empty spot', 'The customer has paid and is still reading.'), ('Add your words', 'A short note in your own voice.'), ('Add a picture', 'Show what the note is about.'), ('Add a link', 'Send them to the guide, the story or the group.')],
  scene=lambda: thanks(fx('1+', app('<b>Your first burn matters</b><p><span data-type="1:Let the wax melt to the edges. It takes about two hours and stops tunnelling."></span></p>' + fx('2+', f'<div class="u-ban" style="background:#fff;color:inherit">{img("candle")}<div><b>Trim the wick to 5 mm</b></div></div>') + fx('3', btn('Read the candle care guide', '', 'u-btn--o')), 'data-hl="1-3"')) + m('A confirmation is on its way to ana@example.com')),
- can=[('Text, images, links', 'Combine them in any order.'), ('Any page', 'Checkout on Plus, and Thank you, Order status and accounts on Basic and up.'), ('Dates', 'Show it for a season or a single weekend.'), ('By device', 'Hide it on mobile, tablet or desktop.')],
+ can=[('Text, images, links', 'Combine them in any order.'), ('Any page', 'Checkout on Plus, Thank you and Order status on Basic and up, and accounts on the Growth plan.'), ('Dates', 'Show it for a season or a single weekend.'), ('By device', 'Hide it on mobile, tablet or desktop.')],
  uses=[('Care instructions', 'Thank you page, all year'), ('Meet the maker', 'Order status page'), ('A recall or delay notice', 'Every page, until resolved')],
  steps=['Create a Custom content widget and write it.', 'Open the page in Shopify’s checkout editor.', 'Add the Custom content block and save.'],
  know=['The checkout page itself needs Shopify Plus.', 'Shopify controls fonts and colours on these pages, so content matches your checkout.'],
- faq=[('Can I add custom text to Shopify checkout?', 'Yes, on Shopify Plus. Below Plus you can add it to the Thank you, Order status and account pages.'), ('Can I use HTML or CSS?', 'No. Shopify does not allow custom HTML or CSS on these pages. The block uses Shopify’s own components.'), ('What is the difference from a banner?', 'A banner is one image with text. Custom content lets you mix several pieces.')],
+ faq=[('Can I add custom text to Shopify checkout?', 'Yes, on Shopify Plus. Below Plus you can add it to the Thank you and Order status pages, and to account pages on the Growth plan and up.'), ('Can I use HTML or CSS?', 'No. Shopify does not allow custom HTML or CSS on these pages. The block uses Shopify’s own components.'), ('What is the difference from a banner?', 'A banner is one image with text. Custom content lets you mix several pieces.')],
  blog=[('customize-shopify-checkout-without-plus', 'Customizing checkout without Plus')], rel=['custom-banner', 'accordion', 'thank-you-page'])
 
-page('accordion', 'trust', 'Accordion FAQ', sp=BASICTY, ap=ANY, on=ALLP, docs='widgets',
+page('accordion', 'trust', 'Accordion FAQ', sp=BASICTY, ap=ANYACC, on=ALLP, docs='widgets',
  h1='Answers that <em>fold away</em>.', title='FAQ Accordion for Shopify Checkout and Thank You Page',
  desc='Add a collapsible FAQ to the Shopify Thank you and Order status pages on Basic and up, and to checkout on Plus. Answers without clutter.',
  card='A tidy FAQ that opens on tap.',
  sub='Returns, delivery, duties. Give every answer a place without pushing the pay button off the screen.',
- what='The Accordion widget adds collapsible questions and answers to the Shopify Thank you, Order status and account pages on Basic and up, and to checkout on Plus. Shoppers tap a question to open it, so long policies take one line until someone needs them.',
+ what='The Accordion widget adds collapsible questions and answers to the Shopify Thank you and Order status pages on Basic and up, to account pages on the Growth plan and up, and to checkout on Plus. Shoppers tap a question to open it, so long policies take one line until someone needs them.',
  setup='Three minutes',
  demo=[('Three questions', 'Three short lines, no wall of text.'), ('Tap to open', 'The returns answer slides out.'), ('Tap another', 'One closes, the next opens.'), ('Back to buying', 'The page stays short.')],
  scene=lambda: checkout(CONTACT + sec('Payment', CARD) + '<div data-hl="0">' + lst('<div class="u-opt" data-cur="1"><span>Can I return it?</span><b data-txt="0:+|1:−|2:+">+</b></div>' + fx('1', '<p style="padding:0 12px 12px">Yes, within 30 days. The return label is free.</p>'), '<div class="u-opt" data-cur="2"><span>When will it arrive?</span><b data-txt="0:+|2:−|3:+">+</b></div>' + fx('2', '<p style="padding:0 12px 12px">Orders before 2 pm ship today and take 3 to 5 days.</p>'), '<div class="u-opt"><span>Are duties included?</span><b>+</b></div>') + '</div>' + btn('Pay now', 'data-cur="3"'), SIDE),
- can=[('As many items as you need', 'Each has its own title and answer.'), ('Open or closed', 'Start with all closed, all open or one open.'), ('One at a time or many', 'Let several stay open together if you like.'), ('Every page', 'Also in customer accounts on paid plans.')],
+ can=[('As many items as you need', 'Each has its own title and answer.'), ('Open or closed', 'Start with all closed, all open or one open.'), ('One at a time or many', 'Let several stay open together if you like.'), ('Every page', 'Also in customer accounts on the Growth plan and up.')],
  uses=[('Return questions', 'Checkout or Thank you page'), ('“Where is my order?”', 'Order status page'), ('Care and setup', 'Thank you page')],
  steps=['Create an Accordion widget and add your questions.', 'Open the page in Shopify’s checkout editor.', 'Add the Smart Checkout Widget block, paste the widget ID and save.'],
  know=['The checkout page itself needs Shopify Plus.', 'Three to five questions is plenty. Your support inbox tells you which.'],

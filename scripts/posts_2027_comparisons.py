@@ -150,7 +150,7 @@ f'''
 [('Can I add upsells to Shopify checkout without Plus?','Not on the checkout page. Shopify only opens it to apps on Plus. Cart, product page, post-purchase and Thank you page offers work on other plans.'),
 ('What is the difference between checkout and post-purchase upsells?','A checkout upsell is added before payment, so it is part of the order. A post-purchase upsell appears after payment and is charged with one click.'),
 ('Which upsell app takes no share of revenue?','Aftersell and Checkout Plus list plan prices, and Smart Checkout Widgets charges by store orders. Zipify, UpsellPlus and Upsell.com price by upsell revenue, orders or both.'),
-('Where does Smart Checkout Widgets show upsells?','On the checkout page for Shopify Plus stores, and on the Thank you, Order status and customer account pages on Basic and up.')],
+('Where does Smart Checkout Widgets show upsells?','On the checkout page for Shopify Plus stores, and on the Thank you and Order status pages on Basic and up, and on customer account pages from the Growth plan.')],
 [INSTALL,docs('upsells','Upsell docs')])
 
 # 4 ------------------------------------------------------------------ surveys

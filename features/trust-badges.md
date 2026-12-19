@@ -1,11 +1,11 @@
 # Trust Badges for Shopify Checkout and Thank You Page
 
-> Trust badges are small icons with a short line, such as “Free returns” or “Secure payment”, that you add to Shopify checkout, the Thank you and Order status pages and customer accounts. You upload the images, write the text and choose the layout.
+> Trust badges are small icons with a short line, such as “Free returns” or “Secure payment”, that you add to Shopify checkout, the Thank you and Order status pages and, on the Growth plan and up, customer accounts. You upload the images, write the text and choose the layout.
 
 - Page: https://smartcheckoutwidgets.com/features/trust-badges/
 - Shows on: Checkout, Thank you, Order status, Account
 - Shopify plan: Shopify Basic and up; Plus for the checkout page
-- App plan: Every app plan, including free
+- App plan: Every app plan, including free; Growth and up on account pages
 - Setup: Three minutes
 - Install: https://apps.shopify.com/smart-checkout-widgets
 - Last reviewed: 2026-12-10
@@ -62,4 +62,4 @@ Only for the checkout page itself. The Thank you and Order status pages work on 
 
 ### What does it cost?
 
-It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000.
+It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000. Showing it on customer account pages needs Growth or higher.
