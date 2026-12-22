@@ -1126,6 +1126,29 @@
         <li>To undo, delete the code, or click <strong>Revert to default</strong> on the email.</li>
       </ul>
 
+      <h3 id="gift-messages">Gift messages from TB Bundles boxes</h3>
+      <p>
+        When a customer sends a build your own box as a gift with
+        <a href="https://thoughtbulb.dev/smart-bundles/">TB Bundles</a>, Shopify saves the message
+        on one line item of the box. Once Delivery Dates is set up, the app also shows it in these places:
+      </p>
+      <ul>
+        <li><strong>Deliveries page.</strong> A <strong>Gift</strong> badge, with the message under the order's items. It is in the printout and in <strong>Export orders</strong> too.</li>
+        <li><strong>Orders list and order page.</strong> With <strong>Tag orders with their date and method</strong> ticked, the order gets the tag <code>Gift message</code>, and the message is added to Additional details. This works for orders without a date too.</li>
+      </ul>
+      <p>
+        To see the message in the <strong>Staff New order email</strong>, go to Settings,
+        Notifications, Staff notifications, New order, click <strong>Edit code</strong> and paste
+        this near the top of the email body:
+      </p>
+<pre><code>{% for line in line_items %}{% for p in line.properties %}{% if p.first == 'Gift message' and p.last != blank %}
+&lt;p style="font-size:16px;margin:0 0 16px;"&gt;&lt;strong&gt;Gift message:&lt;/strong&gt;&lt;br&gt;{{ p.last | escape | newline_to_br }}&lt;/p&gt;
+{% endif %}{% endfor %}{% endfor %}</code></pre>
+      <p>
+        Orders without a gift message show nothing extra. <strong>Send test</strong> uses a sample
+        order, so place a test order with a gift message to check it.
+      </p>
+
       <h2 id="delivery-capacity">Delivery capacity</h2>
       <p>
         Delivery capacity limits how much each delivery or pickup date can take, counted in
