@@ -424,6 +424,7 @@
         <li><a href="#results">Results</a></li>
         <li><a href="#sidekick">Sidekick</a></li>
         <li><a href="#ai-assistants">AI assistants</a></li>
+        <li><a href="#judgeme-email">Judge.me Email</a></li>
         <li><a href="#conditions">Conditions reference</a></li>
         <li><a href="#plans">Plans and order limits</a></li>
         <li><a href="#troubleshooting">Troubleshooting</a></li>
@@ -1491,6 +1492,30 @@
       </ul>
       <p>
         Treat the URL like a password. You can replace it or turn it off on the same page.
+      </p>
+
+      <h2 id="judgeme-email">Judge.me Email</h2>
+      <p>
+        If you send email with <strong>Judge.me Email</strong>, what customers do in your
+        checkout widgets can start a flow there.
+      </p>
+      <ol>
+        <li>Install Judge.me Email on the same store.</li>
+        <li>In Smart Checkout Widgets, open <strong>Judge.me Email</strong> and choose <strong>Connect</strong>.</li>
+        <li>Approve the connection in Judge.me. You come back to the app when it is done.</li>
+        <li>In Judge.me Email, create a flow, choose one of the triggers below, write the email and turn the flow on.</li>
+      </ol>
+      <h3 id="judgeme-email-triggers">Triggers and what your email can show</h3>
+      <ul>
+        <li><strong>Customer edited an order:</strong> order number, what changed and a short summary. Needs <a href="#order-editing">order editing</a>.</li>
+        <li><strong>Delivery or pickup date booked:</strong> order number, date, method and time window. Needs <a href="#delivery-dates">delivery dates</a>. Sent when the order is placed, not when the date is changed later.</li>
+        <li><strong>Post-purchase survey answered:</strong> order number, question, answer, and the reward code with its end date if you give one. Needs the <a href="#survey">survey</a>. What a customer types under &ldquo;Something else&rdquo; is not sent.</li>
+        <li><strong>Customer's birthday month started:</strong> the birthday, once a year. Needs a birthday question in <a href="#customer-accounts">Profile fields</a>.</li>
+      </ul>
+      <p>
+        Judge.me Email only writes to people who are already its contacts and who may receive that
+        email. Each event sends the customer's email address and the details above to Judge.me.
+        Nothing is sent before you connect, or after you choose <strong>Disconnect</strong>.
       </p>
 
       <h2 id="conditions">Conditions reference</h2>
