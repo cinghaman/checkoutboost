@@ -10,6 +10,7 @@ Last reviewed: 2026-12-01.
 
 - [Smart Checkout Widgets homepage](https://smartcheckoutwidgets.com/): Product overview, capabilities, plans, frequently asked questions, and installation path.
 - [Documentation](https://smartcheckoutwidgets.com/docs/): How to configure widgets, checkout gifts, upsells, the progress bar and upsells on the online store, shipping and payment method rules, customer account blocks, delivery dates, rule conditions, plan order limits, and troubleshooting.
+- [Judge.me Email setup guide](https://smartcheckoutwidgets.com/docs/judgeme-email/): Connect Judge.me Email, choose a trigger (order edited, delivery date booked, survey answered, birthday month), use event tags in the email, test and troubleshoot.
 - [Smart Checkout Widgets on the Shopify App Store](https://apps.shopify.com/smart-checkout-widgets): Public app listing and installation page.
 - [Pricing and plan limits](https://smartcheckoutwidgets.com/pricing.md): Machine-readable details for the Starter, Growth, Advanced and Pro plans.
 - [App comparisons](https://smartcheckoutwidgets.com/compare/): All comparison pages.
