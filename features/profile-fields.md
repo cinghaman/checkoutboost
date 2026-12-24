@@ -64,7 +64,7 @@ No. Questions sit on the profile page and never block an order.
 
 ### Do I need Shopify Plus for profile fields?
 
-No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

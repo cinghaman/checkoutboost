@@ -69,7 +69,7 @@ The palette should read as warm near-white paper, deep navy-charcoal ink, and a 
 
 ## Audience
 
-- Primary: Shopify merchants on any plan (Basic, Shopify, Advanced, Plus) who install apps themselves
+- Primary: Shopify merchants on any plan (Basic, Grow, Advanced, Plus) who install apps themselves
 - Secondary: ecommerce agencies and Shopify Plus operators
 
 Changed 2026-09-25. Most installs are non-Plus stores, and they were leaving within

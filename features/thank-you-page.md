@@ -45,7 +45,7 @@
 
 ### Can I customize the Shopify Thank you page without Plus?
 
-Yes. Shopify lets apps add blocks to the Thank you and Order status pages on Basic, Shopify, Advanced and Plus.
+Yes. Shopify lets apps add blocks to the Thank you and Order status pages on Basic, Grow, Advanced and Plus.
 
 ### What should I put on the Thank you page?
 
@@ -57,7 +57,7 @@ Shopify replaced the old Thank you page, along with its additional scripts. App 
 
 ### Do I need Shopify Plus for thank you and order status pages?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

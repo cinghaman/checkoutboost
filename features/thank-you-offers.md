@@ -57,7 +57,7 @@ Yes. Set a minimum order total, trigger products, or both.
 
 ### Do I need Shopify Plus for post-purchase offers?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

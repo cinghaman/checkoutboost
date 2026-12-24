@@ -58,7 +58,7 @@ Yes. Hide it unless the customer has a tag, has ordered before or has spent a ce
 
 ### Do I need Shopify Plus for payment rules?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

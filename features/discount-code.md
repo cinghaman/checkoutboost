@@ -58,7 +58,7 @@ Not from this block. For one-use codes, use the post-purchase survey reward.
 
 ### Do I need Shopify Plus for discount code block?
 
-No. It works on Basic, Shopify, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus, with Shopify’s new customer accounts. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

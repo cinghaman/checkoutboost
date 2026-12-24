@@ -59,7 +59,7 @@ No. If a date already has more than the new limit, it is marked over and takes n
 
 ### Do I need Shopify Plus for delivery capacity?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

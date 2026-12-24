@@ -58,7 +58,7 @@ No. It reads orders from Shopify in the background.
 
 ### Do I need Shopify Plus for results?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 

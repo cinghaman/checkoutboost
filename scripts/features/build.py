@@ -99,7 +99,7 @@ def faqs(p):
     q1 = (f'Do I need Shopify Plus for {n.lower() if n != "Sidekick and AI assistants" else "AI assistants"}?',
       'Yes. Shopify only lets apps add to the checkout page on Plus, so this feature needs a Plus store.' if p['sp'] == PLUS else
       'Only for the checkout page itself. The Thank you and Order status pages work on Shopify Basic and up.' if 'Plus for' in p['sp'] else
-      'No. It works on Basic, Shopify, Advanced and Plus' + (', with Shopify’s new customer accounts' if 'accounts' in p['sp'] else '') + '. Shopify’s own Starter plan cannot run it.')
+      'No. It works on Basic, Grow, Advanced and Plus' + (', with Shopify’s new customer accounts' if 'accounts' in p['sp'] else '') + '. Shopify’s own Starter plan cannot run it.')
     q2 = ('What does it cost?', {'Pro': 'It is part of the Pro plan at $99 a month, or $950.40 a year, with unlimited orders and a 7-day free trial.', 'Growth, Advanced and Pro': 'It is included from the Growth plan at $29 a month, for up to 1,000 orders, with a 7-day free trial.'}.get(p['ap'], 'It is on every plan. The free Starter plan covers up to 100 orders a month, and Growth is $29 a month for up to 1,000.' + (' Showing it on customer account pages needs Growth or higher.' if 'account pages' in p['ap'] else '')))
     return p['faq'] + [q1, q2]
 

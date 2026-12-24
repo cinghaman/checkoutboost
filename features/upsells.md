@@ -59,7 +59,7 @@ On your online store, never. In checkout you can choose to hide them.
 
 ### Do I need Shopify Plus for upsells?
 
-No. It works on Basic, Shopify, Advanced and Plus. Shopify’s own Starter plan cannot run it.
+No. It works on Basic, Grow, Advanced and Plus. Shopify’s own Starter plan cannot run it.
 
 ### What does it cost?
 
