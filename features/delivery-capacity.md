@@ -20,6 +20,7 @@
 ## What you can do
 
 - **Count your way:** Limit orders, or give each variant a number so a box of 12 counts as 12.
+- **Limit each method:** Give shipping, local delivery and pickup their own daily limits, with or without one for the whole day.
 - **Change one date:** Override the limit for a holiday, or close a day for shipping while pickup stays open.
 - **Reserve places:** Set units aside for an event, with a note, before customers can book them.
 - **Hold while they pay:** A chosen date is held for the time you set, so two shoppers cannot take the last place.
@@ -27,7 +28,7 @@
 ## When to use it
 
 - Bakeries: Limit the items baked per day
-- One delivery van: Limit the orders per day
+- One delivery van: Allow 20 van deliveries and 50 pickups a day
 - A catering job on Saturday: Reserve 100 units on that date
 
 ## Set it up
@@ -48,6 +49,10 @@
 ### Can I limit the number of orders per day on Shopify?
 
 Yes, by delivery or pickup date. Set a daily limit in orders or units, and full dates close themselves in the calendar.
+
+### Can delivery and pickup have different limits?
+
+Yes. Set a limit for shipping, local delivery or pickup, for example 20 van deliveries and 50 pickups. When one is full, the others stay open. Time windows do not have their own limits.
 
 ### What if two customers want the last slot?
 
